@@ -4186,6 +4186,150 @@
       "source_record": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-annual-report-1987-part-i-and-part-ii"
     },
     {
+      "id": "2001-court-statistics-report",
+      "year": 2001,
+      "title": "Court Statistics Report: Statewide Caseload Trends FY 1990–91 through FY 1999–2000",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2001.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5571"
+    },
+    {
+      "id": "2003-court-statistics-report",
+      "year": 2003,
+      "title": "Court Statistics Report: Statewide Caseload Trends FY 1992–93 through FY 2001–02",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2003.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5571"
+    },
+    {
+      "id": "2004-court-statistics-report",
+      "year": 2004,
+      "title": "Court Statistics Report: Statewide Caseload Trends FY 1993–94 through FY 2002–03",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2004.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5571"
+    },
+    {
+      "id": "2005-language-need-interpreter-use-study",
+      "year": 2005,
+      "title": "2005 Language Need and Interpreter Use Study",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/2005languageneed.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5035"
+    },
+    {
+      "id": "2010-language-need-interpreter-use-study",
+      "year": 2010,
+      "title": "2010 Language Use and Interpreter Need in California Superior Court",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/language-interpreterneed-10.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5035"
+    },
+    {
+      "id": "2015-language-need-interpreter-use-study",
+      "year": 2015,
+      "title": "2015 Language Need and Interpreter Use Study",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2015-language-need-and-interpreter-use-study.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5035"
+    },
+    {
+      "id": "2020-language-need-interpreter-use-study",
+      "year": 2020,
+      "title": "2020 Language Need and Interpreter Use Study",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2020-language-need-interpreter-use-study-gov68563.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5035"
+    },
+    {
+      "id": "2025-language-need-interpreter-use-study",
+      "year": 2025,
+      "title": "2025 Language Need and Interpreter Use Study",
+      "url": "https://courts.ca.gov/system/files/file/lr-2025-language-need-and-interpreter-use-study-gov-68563.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5035"
+    },
+    {
+      "id": "2016-criminal-case-dispositions-race-ethnicity",
+      "year": 2016,
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2016",
+      "url": "https://www.courts.ca.gov/documents/lr-2016-pc1170_45-Disposition-Crim-Race-and-Ethnicity.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5339"
+    },
+    {
+      "id": "2017-criminal-case-dispositions-race-ethnicity",
+      "year": 2017,
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2017",
+      "url": "https://www.courts.ca.gov/documents/lr-2017-PC1170-report.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5339"
+    },
+    {
+      "id": "2018-criminal-case-dispositions-race-ethnicity",
+      "year": 2018,
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2018",
+      "url": "https://www.courts.ca.gov/documents/lr-2019-JC-disposition-of-criminal-cases-race-ethnicity-pc1170_45.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5339"
+    },
+    {
+      "id": "2022-criminal-case-dispositions-race-ethnicity",
+      "year": 2022,
+      "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2022 (published November 2024)",
+      "url": "https://www4.courts.ca.gov/documents/lr-2024-criminal-dispositions-by-race-ethnicity-1170.45.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/5339"
+    },
+    {
+      "id": "2023-bias-mitigation-pretrial-processing",
+      "year": 2023,
+      "title": "Bias Mitigation in Pretrial Processing: Report to the Legislature",
+      "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2023-bias-mitigation-pretrial-processing-pen-1320.35.pdf",
+      "source": "Judicial Council of California",
+      "source_record": "https://agencyreports.ca.gov/report/45960"
+    }
+  ],
+  "additional_sources_count": 17,
+  "total_records": 609,
+  "text_extraction_targets": [
+    {
+      "id": "1981-judicial-council-annual-report",
+      "year": 1981,
+      "title": "1981 Judicial Council Report to the Governor and the Legislature; Annual Report of the Administrative Office of the California Courts",
+      "pages": 268,
+      "url": "https://www.ojp.gov/sites/ojp/files/media/document/80841NCJRS.pdf",
+      "source": "U.S. Department of Justice, NCJRS",
+      "source_record": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-part-1-1981-judicial-council-report"
+    },
+    {
+      "id": "1982-judicial-council-annual-report",
+      "year": 1982,
+      "title": "1982 Judicial Council Report to the Governor and the Legislature; Annual Report of the Administrative Office of the California Courts",
+      "pages": 255,
+      "url": "https://www.ojp.gov/pdffiles1/Digitization/83990NCJRS.pdf",
+      "source": "U.S. Department of Justice, NCJRS",
+      "source_record": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-1-1982-judicial-council-report-governor"
+    },
+    {
+      "id": "1983-judicial-council-annual-report",
+      "year": 1983,
+      "title": "Judicial Council of California Annual Report, 1983",
+      "pages": 257,
+      "url": "https://www.ojp.gov/pdffiles1/Digitization/91190NCJRS.pdf",
+      "source": "U.S. Department of Justice, NCJRS",
+      "source_record": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-annual-report-1983"
+    },
+    {
+      "id": "1987-judicial-council-annual-report",
+      "year": 1987,
+      "title": "Judicial Council of California Annual Report, 1987, Parts I and II",
+      "pages": 280,
+      "url": "https://www.ojp.gov/pdffiles1/Digitization/106831NCJRS.pdf",
+      "source": "U.S. Department of Justice, NCJRS",
+      "source_record": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-annual-report-1987-part-i-and-part-ii"
+    },
+    {
       "id": "1998-court-statistics-report",
       "year": 1998,
       "title": "Court Statistics Report: Statewide Workload Trends FY 1987–88 through FY 1996–97",
@@ -4482,6 +4626,5 @@
       "source_record": "https://agencyreports.ca.gov/report/5339"
     }
   ],
-  "additional_sources_count": 41,
-  "total_records": 633
+  "text_extraction_target_count": 41
 }
