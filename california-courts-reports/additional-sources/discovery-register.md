@@ -1,6 +1,6 @@
 # Additional Judicial Council report discoveries
 
-This register records independently located sources added beyond the 592-entry source catalog. It distinguishes full reports available for extraction from bibliographic records and summaries. A record is not represented as full-text until a corresponding UTF-8 file exists under `full-text/`.
+This register documents 41 independently located PDF source targets. Seventeen are unique reports not already represented by the same PDF URL in the 592-entry catalogue; 24 are independent copies of reports already catalogued and are retained as full-text extraction targets, not duplicate catalogue entries. It distinguishes full reports available for extraction from bibliographic records and summaries. A record is not represented as full-text until a corresponding UTF-8 file exists under `full-text/`.
 
 ## Historical annual reports recovered through the U.S. Department of Justice NCJRS
 
