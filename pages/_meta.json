@@ -1,7 +1,4 @@
 {
-  "index": "Overview",
-  "catalog": "Browse Reports",
-  "full-text": "Full Text",
-  "discovery": "Source Register",
-  "manifest": "Extraction Data"
+  "index": "Reports",
+  "reports": "Subject Index"
 }
