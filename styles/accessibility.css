@@ -1,0 +1,40 @@
+/*
+ * Accessibility refinements for the documentation site.
+ * Keep these rules additive so Nextra retains control of its layout and color themes.
+ */
+
+/* Make keyboard position consistently visible against light and dark themes. */
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 3px solid Highlight;
+  outline-offset: 3px;
+}
+
+/* Do not rely on color alone to distinguish links in article content. */
+main a:not([role='button']) {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+/* Respect the operating system's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Preserve visible boundaries and system colors in Windows high-contrast mode. */
+@media (forced-colors: active) {
+  :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  main a:not([role='button']) {
+    color: LinkText;
+  }
+}
