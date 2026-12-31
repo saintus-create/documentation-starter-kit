@@ -1,0 +1,1746 @@
+Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2018
+Year: 2018
+Source: Judicial Council of California
+Official/source PDF: https://www.courts.ca.gov/documents/lr-2019-JC-disposition-of-criminal-cases-race-ethnicity-pc1170_45.pdf
+Source record: https://agencyreports.ca.gov/report/5339
+PDF pages: 31
+SHA-256: 0dccf918577490158db94d42d09fd72afaa647d34095d5d3838a6393cd0ba0ea
+Extraction: PyMuPDF text; OCR fallback on 2 sparse pages.
+Note: page markers preserve the original PDF page sequence.
+
+
+--- PAGE 1 ---
+
+455 Golden Gate Avenue
+
+San Francisco, CA 94102-3688
+Tel 415-865-4200
+
+TDD 415-865-4272
+
+Fax 415-865-4205
+
+www.courts.ca. gov
+
+HON. TANI G, CANTIL-SAKAUYE
+Chief Justice of California
+Chair of the Judicial Council
+
+HON. DOUGLAS P. MILLER
+Chair, Executive and Planning Committee
+
+HON. DAVID M. RUBIN
+Chair, Judicial Branch Budget Committee
+Chair, Litigation Management Committee
+
+HON. KENNETH K. SO
+Chair, Policy Coordination and
+Liaison Committee
+
+HON. HARRY E. HULL, JR.
+Chair, Rules and Projects Committee
+
+HON. MARSHA G, SLOUGH
+Chair, Technology Committee
+
+Hon. Marla O. Anderson
+Hon. Richard Bloom
+
+Hon. C, Todd Bottke
+
+Hon. Stacy Boulware Erie
+Hon. Kevin C. Brazile
+Hon, Kple S. Brodie
+
+Hon. Ming W. Chin
+
+Hon, Sarnuel K. Feng
+
+Ms, Rachel W. Hill
+
+Hon. Harold W. Hopp
+Hon. James M. Humes
+Ms, Audra Toara
+
+Hon. Hannah Beth Jackson
+‘Mr. Patrick M. Kelly
+
+Hon. Dalila C. Lyons
+Hon. Gary Nadler
+
+Ms. Gretchen Nelson
+
+ADVISORY MEMBERS
+Mr. Jake Chatters
+
+Ms. Kimberly Flener
+
+Hon. Scott M. Gordon
+
+Hon. Patricia M. Lucas
+
+Hon. Stuart M. Rice
+
+Mr, Michael M. Roddy
+
+Ms, Andrea K, Wallin Rohmann
+Hon. Rebecca Wightman
+
+MR. MARTIN HOSHINO
+Administrative Director,
+Judicial Council
+
+JUDICIAL COUNCIL OF CALIFORNIA
+
+February 14, 2019
+
+Ms. Diane F, Boyer-Vine
+Legislative Counsel
+
+State Capitol, Room 3021
+Sacramento, California 95814
+
+Ms. Erika Contreras
+Secretary of the Senate
+
+State Capitol, Room 400
+Sacramento, California 95814
+
+Mr. E. Dotson Wilson
+
+Chief Clerk of the Assembly
+State Capitol, Room 3196
+Sacramento, California 95814
+
+Re: Disposition of Criminal Cases According to the Race and Ethnicity of
+the Defendant: 2018 Report to the California Legislature as Required by
+Penal Code Section 1170.45
+
+Dear Ms. Boyer-Vine, Ms. Erika Contreras, and Mr. Wilson:
+
+Attached is the Judicial Council report on criminal dispositions according
+to the race and ethnicity of the defendant, as required under Penal Code
+section 1170.45. This report is produced by analyzing the disposition of
+felony arrests using data provided by the California Department of Justice.
+
+The 2018 report indicates that legal factors such as prior criminal record
+and offense type are the primarily drivers of disposition outcomes.
+Demographic factors including age, gender, and race/ethnicity also had a
+significant impact on conviction, level of conviction offense, and
+sentencing.
+
+If you have any questions related to this report, please contact Ms. Shelley
+Curran, Director, Criminal Justice Services, at 415-865-4013 or
+
+shelley.curran@jud.ca.gov.
+
+--- PAGE 2 ---
+
+Ms. Diane F. Boyer-Vine
+Ms. Erika Contreras
+
+Mr. E. Dotson Wilson
+February 14, 2019
+
+Page 2
+
+Sincerely,
+
+Yan
+
+Martin Hoshino
+Administrative Director
+Judicial Council
+
+MH/SJ/SC/ts
+Attachment
+cc: Members of the Judicial Council’s Criminal Law Advisory Committee
+
+Eric Dang, Policy Consultant, Office of Senate President pro Tempore Toni G. Atkins
+Amy Alley, Policy Advisor, Office of Senate President pro Tempore Toni G. Atkins
+
+Alf Brandt, Senior Counsel, Office of Assembly Speaker Anthony Rendon
+Gabrielle Zeps, Policy Consultant, Office of Assembly Speaker Anthony Rendon
+Anita Lee, Senior Fiscal and Policy Analyst, Legislative Analyst’s Office
+Tina McGee, Executive Secretary, Legislative Analyst’s Office
+
+Margie Estrada, Chief Counsel, Senate Judiciary Committee
+
+Scott Seekatz, Consultant, Senate Republican Policy Office
+
+Alison Merrilees, Chief Counsel, Assembly Judiciary Committee
+
+Paul Dress, Consultant, Assembly Republican Office of Policy & Budget
+Amy Leach, Minute Clerk, Office of Assembly Chief Clerk
+
+Cory T. Jasperson, Director, Governmental Affairs, Judicial Council
+
+Peter Allen, Director, Public Affairs, Judicial Council
+
+Yvette Casillas-Sarcos, Administrative Coordinator, Governmental A ffairs, Judicial Council
+
+--- PAGE 3 ---
+
+Disposition of
+
+Criminal Cases
+
+According to the
+
+Race and Ethnicity
+
+of the Defendant
+
+2018 REPORT TO THE CALIFORNIA
+LEGISLATURE AS REQUIRED BY PENAL
+CODE SECTION 1170.45
+
+--- PAGE 4 ---
+
+Judicial Council of California
+Operations and Programs Division
+Criminal Justice Services
+455 Golden Gate Avenue
+San Francisco, California 94102-3688
+
+
+This report has been prepared and submitted to the California Legislature as required
+by Penal Code section 1170.45.
+
+This report is also available on the California Courts website at www.courts.ca.gov.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                          ii
+
+--- PAGE 5 ---
+
+JUDICIAL COUNCIL OF CALIFORNIA
+
+                 Hon. Tani G. Cantil-Sakauye
+                 Chief Justice of California and
+                  Chair of the Judicial Council
+
+                          Martin Hoshino
+                    Administrative Director
+                          Judicial Council
+
+   OPERATIONS & PROGRAMS DIVISION
+                           Robert Oyung
+                    Chief Operating Officer
+
+          CRIMINAL JUSTICE SERVICES
+                          Shelley Curran
+                                Director
+
+                          Francine Byrne
+Manager, Program Administration and Evaluation
+
+                             Sal Lempert
+  Research Analyst and Primary Author of Report
+
+                              Jeffrey Wu
+Associate Analyst and Secondary Author of Report
+
+
+
+
+
+
+
+
+
+
+
+                                      3
+
+--- PAGE 6 ---
+
+Introduction
+
+Background
+This report examines the disposition of criminal cases across racial/ethnic groups as
+required by Penal Code section 1170.45. 1 In order to identify patterns by race/ethnicity, it
+also analyzes the impact of age, gender, and legal predictors—including criminal history
+and type of arrest—on disposition outcomes. This report fulfills the legislative mandate
+by identifying criminal case disposition outcomes broken out by race/ethnicity based on
+three distinct outcome measures: conviction rates, level of conviction offense (i.e., felony
+versus misdemeanor), and whether a prison or lesser sentence was imposed.
+
+Source of Data
+The data used in this report come from the Offender-Based Transaction Statistics (OBTS)
+data set, which is a compilation of data on adult felony arrest dispositions produced
+annually by the California Department of Justice (DOJ). The DOJ extracts information
+from their Automated Criminal History System, which is comprised of information
+reported to the DOJ by law enforcement agencies, prosecutors, and courts through
+fingerprint cards (FD-249) and Adult Disposition of Arrest and Court Action (JUS 8715)
+forms, on paper or electronically. The OBTS data track the processing of felony arrests
+from the point of entry into the criminal justice system to the point of final disposition.
+This data set only contains data for adult felony arrests with final dispositions in 2017.
+Arrests that occurred before 2017 are included if their final disposition date was in 2017. 2
+
+Figure 1 shows the number of dispositions at distinct case processing stages for all OBTS
+felony arrest dispositions in 2017. The entry point for cases analyzed in this report is a
+felony arrest. OBTS recorded 218,933 adult felony arrests with final dispositions in
+calendar year 2017. Of OBTS felony arrest cases, 22 percent were dropped by law
+enforcement or prosecution before being filed with the court. An arresting agency or the
+prosecutor may dispose of the case for multiple reasons including insufficient or
+inadmissible evidence, lack of probable cause, or absence of a witness. The remaining 78
+percent (171,197) of cases proceeded to a court disposition. The race/ethnicity
+breakdown for filed cases closely resembles that of all felony arrest cases. This report
+focuses on felony defendants with final court dispositions, thus all data and analyses
+presented in the remainder of the report include only filed cases. 3
+
+Analysis
+This report presents findings based on three case disposition outcome measures:
+
+      •     Conviction rates (i.e., whether a case results in a conviction or alternatively in a
+            dismissal or acquittal);
+
+
+1 See Appendix A.
+2 OBTS 2017 Technical Manual.
+3 For summary statistics of all felony defendants, see Appendix B, Table B1.
+
+
+
+                                                                       4
+
+--- PAGE 7 ---
+
+•      Conviction offense level (i.e., whether the case resulted in a felony or
+             misdemeanor conviction); and
+      •      Type of sentence (i.e., whether the defendant was sentenced to prison or received
+             a lesser sentence). 4
+
+For each outcome, descriptive information is presented on patterns seen in the data. In
+addition to looking at the breakdown of the data by race/ethnicity, several other legal and
+demographic features that may relate to outcomes are also described and analyzed,
+including gender, age, prior criminal history, and features of the current arrest offense or
+offenses. Next, statistical testing is used to determine whether race/ethnicity plays a role
+in predicting disposition outcomes above and beyond differences across groups in these
+other relevant legal and demographic factors (see Appendix B for detail).
+
+Limitations
+Differences in the disposition of misdemeanor arrests by race/ethnicity are not addressed
+in this report. OBTS is not a complete record of all felony arrests in the state, but rather
+the subset of those with final dispositions in 2017 reported to the DOJ—estimated by the
+Criminal Justice Statistics Center (CJSC) to be about 65 to 75 percent of all felony arrests
+disposed in the 2017 calendar year. The OBTS data focus on the most serious arrest
+charge, without providing additional detail on secondary arrest offenses. OBTS
+sentencing data contain the category of sentences (e.g., prison or jail), but do not include
+the length of sentence. Similarly, prior criminal records are grouped into broad
+categories. An analysis of more detailed data would allow for the control of a wider array
+of factors that may account for more of the differences in outcome based on race and
+ethnicity. 5
+
+None of the results found in this report can be taken as causal evidence of discrimination
+or bias at any point in the system. The analyses presented here are correlational, and any
+correlations between race and outcomes could be the result of more detailed case
+information not contained in OBTS. Additionally, each outcome discussed is reached
+through the interaction of many actors and structural elements within the system, and so
+cannot be attributed to any single actor. It is important to note that approximately 97
+percent of convictions are a result of plea bargain agreements in which both the
+prosecutor and defense agree to the terms prior to judicial action.
+
+
+
+
+
+
+
+4 Nonprison sentences in OBTS are referred to as miscellaneous sentences and include jail, probation,
+combined probation and jail, and fines.
+5 Examples of more detailed data include information on prior offense type, warrants, and prior probation
+or parole violations.
+
+                                                                             5
+
+--- PAGE 8 ---
+
+Figure 1: Numbers of Dispositions at Distinct Case Processing
+
+                                                               Stages in OBTS (2017)
+
+
+
+
+
+
+
+                                                                             2017 OBTS
+
+                                                                          Felony arrests
+                                                                            N = 218,933
+
+
+
+
+
+
+
+                Releases
+
+
+
+
+         Law enforcement/
+
+       Prosecution release
+
+              dispositions
+
+         N = 47,736 (22%)
+
+
+
+Pre-filing
+
+                                                               Final court dispositions
+Post-filing
+                                                               N = 171,197 (78%)
+
+
+
+
+
+             Dismissed
+
+             N = 25,319 (15%)
+                                                                                                                                            Sentences
+
+
+             Acquitted
+             N = 473 (<1%)
+
+                                                                                                                                      Death
+                                                                                                                                      N = 11 (<1%)
+
+
+
+
+                                                                                                                                      Prison
+
+                                                                                                                                      N = 28,333 (20%)
+
+
+
+                                                                                                                                      Probation & jail
+
+                                                                                                                                      N = 80,995 (56%)
+                                                                       Convicted & sentenced
+
+                                                                       N = 144,520 (84%)
+         Other processing
+                                                                                                                                      Probation only
+
+                                                                                                                                      N = 11,465 (8%)
+
+
+        Diversion dismissed
+
+        N = 806 (<1%)                                                                                                                 Jail only
+                                                                                                                                      N = 18,633 (13%)
+
+        Certified to juvenile court
+                                                                             Other (Not guilty by
+        N = 40 (<1%)
+                                                                             reason of insanity;                                      Fine only
+
+                                                                             Defendant deceased)                                      N = 1,421 (<1%)
+
+                                                                             N = 39 (<1%)
+
+                                                                                                                                      Others
+                                                                                                                                      N = 3,673 (2%)
+
+
+
+
+                                                                                   6
+
+--- PAGE 9 ---
+
+Demographics of Felony Defendants
+
+
+Gender
+
+Males made up 80.8 percent of the defendants reported to have received a court
+disposition in 2017; females made up 19.2 percent. Compared to the state as a whole, in
+which males are 50 percent of the population, 6 felony defendants are disproportionately
+male (80.8 percent).
+
+Age
+
+Relative to the state’s population, felony defendants are more concentrated between the
+ages of 20–39 years of age (figure 2). 7 Compared to the California population, defendants
+ages 20–29 (38.5 percent) and 30–39 (30.5 percent) were arrested for felony-level
+offenses at disproportionately high rates, and those aged 40–49 (15.6 percent) at
+somewhat higher rates. Defendants aged 15–19 (4 percent) and 60 or older (2.7 percent)
+were arrested at disproportionately lower rates relative to the state’s population, and those
+ages 50–59 (8.7 percent) at somewhat lower rates. 8
+
+
+                     Figure 2: Age Distribution for California Residents and
+                                              Felony Defendants in 2017
+
+                                                   CA Residents          Fel ony Defendants
+
+         50%
+         45%
+                                               38.5%
+         40%
+         35%
+                                                                   30.5%
+         30%
+         25%
+                                                                                                                           20.0%
+         20%
+                                                                                        15.6%
+                                         14.2%
+                                                             13.5%                13.0%               12.9%
+         15%
+                                                                                                             8.7%
+         10%         7.0%
+                           4.0%
+                                                                                                                                  2.7%
+          5%
+          0%
+                     15-19 yrs            20-29 yrs           30-39 yrs            40-49 yrs           50-59 yrs             60+ yrs
+                                                                            Age
+
+
+
+
+
+
+6 Data on gender/sex are based on the California Department of Finance’s total state population estimate for
+2017, www.dof.ca.gov/Forecasting/Demographics/Projections/.
+
+7 The OBTS file contains the date of birth and date of disposition for each felony defendant, from which
+we calculate “age at the time of disposition.” This information was classified into the following age
+categories: ages 15–19, 20–29, 30–39, 40–49, 50–59, and 60 or older.
+8 Age data were drawn from the California Department of Finance’s total state population estimate for
+2017, www.dof.ca.gov/Forecasting/Demographics/Projections/.
+
+                                                                       7
+
+Percentage
+
+--- PAGE 10 ---
+
+Race/ethnicity
+
+Throughout the report, the terms race and ethnicity are based on U.S. Census Bureau
+categorizations. As with age and gender, the racial and ethnic makeup of felony
+defendants differs from the general population (figure 3). Black individuals make up 19.5
+percent of felony defendants and 5.7 percent of the total California population.
+Asian/Pacific Islander (PI) individuals make up 3.3 percent of felony defendants
+compared to 13.9 percent of the general population. Hispanic individuals make up 43.2
+percent of felony defendants and 39.5 percent of the overall state population, and white
+individuals represent 34 percent of felony defendants and 37.8 percent of the general
+population.
+
+
+                        Figure 3: Race/Ethnicity Distributions of California
+                                 Residents and Felony Defendants in 2017
+
+                                                   CA Residents          Fel ony Defendants
+
+         50%
+                                                                                              43.2%
+         45%
+                                                                                      39.5%
+                                                                                                                    37.8%
+         40%
+                                                                                                                             34.0%
+         35%
+         30%
+         25%
+                                                                19.5%
+         20%
+                        13.9%
+         15%
+         10%
+                                                       5.7%
+                                 3.3%
+          5%
+          0%
+                           Asian/PI                         Black                        Hispanic                        White
+                                                                    Race/Ethnicity
+
+
+
+Prior criminal record
+
+The vast majority of felony cases in the data set involved defendants who already had a
+criminal record (figure 4). Only 10.8 percent of felony defendants had no identified prior
+criminal record. Nearly 20 percent had one or more identified prior prison commitments,
+while the majority of defendants (64.6 percent) had prior criminal history not involving
+prison commitment, which OBTS labels as a “miscellaneous” prior record. 9 A small
+number of defendants (4.8 percent) had an unspecified prior record. 10
+
+
+
+
+9 OBTS contains limited information on prior criminal record; no further distinctions are available in the
+“miscellaneous prior record” category.
+
+10 This category, according to the OBTS technical manual and denoted by a blank for this field, represents a
+“lengthy record (prior to 1982).” This category will not be looked at in the analyses due to the lack of
+specificity, as it is unknown whether these criminal records involve a prior prison commitment.
+
+                                                                       8
+
+Percentage
+
+--- PAGE 11 ---
+
+Figure 4: Prior Record of Felony Defendants
+
+
+
+
+
+Arrest offense type
+The largest proportion of felony defendants in OBTS were arrested for violent crimes
+(32.4 percent), followed by defendants arrested for property offenses (29.4 percent) and
+other felony offenses (22.5 percent). Defendants arrested for drug offenses (15.7 percent)
+comprised the smallest group in the OBTS file for calendar year 2017. 11
+                 Figure 5: Arrest Offense Type for Felony Defendants
+
+
+
+
+
+
+
+
+
+
+
+
+11 Categories are based on those used by the Bureau of Justice Statistics. Violent offenses include homicide,
+rape, robbery, and assault. Property offenses include burglary, theft, forgery, and arson. Drug offenses
+include all felony-level drug offenses. Other felony offenses include all weapons offenses and a range of
+other offenses such as vandalism and driving under the influence of drugs or alcohol.
+                                                                       9
+
+--- PAGE 12 ---
+
+Outcomes
+
+This report presents findings based on three case outcomes:
+
+      •     Conviction rates (i.e., whether a case results in a conviction or alternatively in a
+            dismissal or acquittal);
+
+      •     Conviction offense level (i.e., whether the case resulted in a felony or
+            misdemeanor conviction); and
+
+      •     Type of sentence (i.e., whether the defendant was sentenced to prison or received
+            a lesser sentence).
+
+The construction of each outcome from the OBTS data set is described briefly below.
+
+Conviction Versus Acquittal/Dismissal
+Once a case has been filed with the court, the case may result in either a conviction or
+alternatively in a dismissal or acquittal. 12 Dismissal and acquittal are combined into a
+single category in the following analyses because there are too few acquittals (473
+acquittals versus 25,319 dismissals) to analyze on their own. It is important to note that
+the vast majority (97 percent) of convictions are achieved by plea bargaining deals that
+are negotiated between the prosecution and defense prior to judicial decisionmaking. 13
+
+Felony Versus Misdemeanor Conviction
+Although all arrest charges in the OBTS data set are felony-level arrests, a reduction in
+charges may occur by plea deal or dismissal of the primary felony charge, resulting in
+conviction on a secondary misdemeanor charge or an infraction. 14 Overall, felony
+convictions made up 57.4 percent and misdemeanors 42.6 percent of convictions. In this
+report, the term “felony conviction rate” is used to refer to the percentage of defendants
+whose conviction was for a felony-level offense as opposed to a lesser offense.
+
+
+
+
+
+12 Other possible outcomes are diversion dismissed (n = 806) or certified to juvenile court (n = 40; this
+occurs when the case is filed as an adult case but it is later found that the defendant was in fact a juvenile at
+the time of the alleged offense), which have been removed from analysis because the numbers are too small
+to analyze separately and they do not conceptually fit with either conviction or dismissal/acquittal.
+13 OBTS does not have a data field for whether a case was resolved by plea or by trial, so it is impossible to
+analyze these outcomes separately. The percentage of convictions achieved by plea deal were calculated
+from Judicial Council of Cal., 2017 Court Statistics Report: Statewide Caseload Trends 2006–2007
+Through 2015–2016, www.courts.ca.gov/documents/2017-Court-Statistics-Report.pdf. This is comparable
+to the proportion of convictions achieved by plea found in other states (95 percent of felony convictions,
+likely even higher for misdemeanor convictions). Bureau of Justice Statistics, State Court Sentencing of
+Convicted Felons 2004, www.bjs.gov/content/pub/html/scscf04/tables/scs04401tab.cfm.
+14 The small number of cases in this data set resulting in infraction conviction (201) were included in the
+misdemeanor category since there were too few to analyze infractions as its own category.
+
+                                                                      10
+
+--- PAGE 13 ---
+
+Prison Versus Intermediate Sentence
+Sentencing is the final disposition outcome analyzed in this report. 15 Sentences vary
+widely, and OBTS only provides the category of sentence without specifying sentence
+length. This report divides sentences into two categories: prison or intermediate sentence.
+Prison sentences are on average longer, and therefore are considered the more severe
+sentencing category 16 in this report. All nonprison sentencing options are categorized in
+this report as “intermediate sentences.” 17
+
+Because convictions below the felony level are categorically ineligible for prison
+sentences, analyses of prison versus intermediate sentences are restricted to defendants
+convicted of a felony. Further restriction to prison-eligible felony crimes is challenging—
+although criminal justice realignment shifted sentencing such that in some cases
+sentences that previously would have been served in state prison are now served in
+county jail, the many exceptions based on criminal history and other factors make it
+difficult to achieve categorical separation among felonies. 18 Therefore, all felony-level
+convictions are included in the analyses. The “prison sentence rate” discussed in the
+following analyses represents the proportion of all felony-level convictions receiving a
+prison sentence.
+
+                               Observed Disposition Outcomes
+
+Prior Criminal Record
+Prior criminal record has significant impact on whether a defendant is convicted, receives
+a felony or misdemeanor conviction, and, if convicted of a felony, receives a prison
+sentence. Figure 6 arrays each outcome (rows) by prior criminal record, arrest offense
+and race/ethnicity (columns). The first column shows that the effect of prior criminal
+history is consistent for each outcome. For example, the conviction rate ranges from a
+low of 79.2 percent for those with no prior record to a high of 87 percent for those with a
+prior prison record. Similarly, the share of those convicted of a felony versus a
+misdemeanor ranges from 45.3 percent for those with no prior record to 71.3 percent for
+those with a prior prison record. And finally, the share of convicted felons sentenced to
+prison was 20 percent for those without a prior prison record and 61 percent for those
+with a prior prison record.
+
+Arrest Offense
+Arrest offense type also has significant impact on whether a defendant is convicted,
+receives a felony or misdemeanor conviction, and, if convicted of a felony, receives a
+prison sentence. However, the pattern varies based on the outcome. For example,
+
+15 Plea deals represent approximately 97 percent of convictions in California and may impact sentencing
+outcomes. See 2017 Court Statistics Report, www.courts.ca.gov/documents/2017-Court-Statistics-
+Report.pdf.
+16 Death sentences were very scarce (11), and therefore were included in the prison category.
+17 Other sentencing options in OBTS include jail, probation, combined probation and jail, and fines.
+18 Assem. Bill 109 (Stats. 2011, ch. 15).
+
+                                                                      11
+
+--- PAGE 14 ---
+
+figure 6 (second column) illustrates the percentage of defendants convicted versus
+dismissed/acquitted by arrest offense type. The highest conviction rates (row 1) are for
+property offenses (87.9 percent), and the lowest for drug offenses (80 percent). Felony
+conviction rates (row 2) for violent and drug crimes both hover near 55 percent, while the
+felony conviction rate for property crimes is 62.2 percent. Prison sentencing rates (row 3)
+range from about 25 percent for drug and property crimes to 45 percent for violent
+crimes.
+Race/Ethnicity
+The percentage of individuals convicted versus dismissed/acquitted by race/ethnicity
+without taking any other factors into account is also presented in figure 6 (third column).
+For all racial/ethnic groups, conviction rates are high (83–87 percent). They range from a
+low of 82.7 percent for the Asian/PI group to a high of 87.3 percent for the Hispanic
+group. Felony conviction rates range from a low of 55 percent for the white group, to
+57.8 percent for the Hispanic group, and to a high of 61.8 percent for the black group.
+The percentage of individuals who received a sentence to prison as opposed to an
+intermediate sentence shows that prison sentences were lower for white (28 percent) and
+Asian/PI (29 percent) groups, and higher for black (40 percent) and Hispanic (38 percent)
+groups.
+
+
+
+
+
+
+
+
+
+
+
+                                                                      12
+
+--- PAGE 15 ---
+
+Figure 6: Observed Outcomes by Prior Criminal History,
+
+                                         Arrest Offense Type, and Race/Ethnicity
+
+
+
+  Prior criminal history                                 Arrest offense type                                       Race/ethnicity
+
+
+
+
+
+
+
+
+
+
+
+
+  100%                                              100%                                                   100%
+
+    95%                                               95%                             87.9                   95%
+                                 87.0
+                          85.2
+                                                                      84.4              %
+    90%                            %                  90%                                                    90%                               87.3%
+                            %
+                                                                        %     80.0
+                   79.2                                                                                                      82.7%82.8%                 83.1%
+    85%                                               85%                                                    85%
+                                                                                %
+                     %
+    80%                                               80%                                                    80%
+
+    75%                                               75%                                                    75%
+
+    70%                                               70%                                                    70%
+
+    65%                                               65%                                                    65%
+
+    60%                                               60%                                                    60%
+
+    55%                                               55%                                                    55%
+
+    50%                                               50%                                                    50%
+
+
+
+                                                    100%                                                  100%
+100%
+
+                                                      90%                                                   90%
+  90%
+
+                                                      80%                                                   80%
+  80%                          71.3
+
+                                 %
+                                                      70%                             62.2                  70%
+  70%
+                                                                                        %                                            61.8%
+                                                                      54.6    54.5
+                        55.0                                                                                                                  57.8%
+                                                      60%                                                   60%
+  60%                                                                   %       %                                                                      54.9%
+                          %                                                                                                 52.9%
+
+                 45.3
+                                                      50%                                                   50%
+  50%
+                   %
+
+                                                      40%                                                   40%
+  40%
+
+  100%                                               100%                                                  100%
+
+    90%                                               90%                                                    90%
+
+    80%                                               80%                                                    80%
+                                 61.2
+    70%                                               70%                                                    70%
+                                   %
+
+    60%                                               60%                                                    60%
+                                                                       45.0
+                                                                         %
+    50%                                               50%                                                    50%
+                                                                                                                                      40.3%
+                                                                                                                                               37.5%
+    40%                   26.3                        40%                              25.1                  40%
+                                                                               24.7
+                                                                                                                             29.3%                      28.3%
+                   19.7
+                            %                                                    %       %
+    30%                                               30%                                                    30%
+                     %
+    20%                                               20%                                                    20%
+
+    10%                                               10%                                                    10%
+
+      0%                                                0%                                                    0%
+
+
+
+
+Note: These graphs show the overall percentages, not controlling for other factors.
+
+
+
+                                                                                    13
+
+Conviction rate
+Felony Conviction Rate
+Prison sentencing rate
+
+--- PAGE 16 ---
+
+Outcomes for Similarly Situated Defendants
+
+The last column in figure 6 illustrates that Hispanics have conviction rates of 87.3
+percent, whites’ rates are 83.1 percent, and Asians and blacks have rates of slightly under
+83 percent. Asian/PI (52.9 percent) and whites (54.9 percent) have a lower rate of felony
+convictions relative to blacks (61.8 percent) and Hispanics (54.9 percent). When
+convicted of a felony, blacks (40.3 percent) and Hispanics (37.5 percent) receive prison
+sentences more often than whites (28.3 percent). However, the differences between
+racial/ethnic groups in these outcomes are confounded by the differences between groups
+in criminal history, features of the current offense or offenses, gender, and age. For
+racial/ethnic differences in these characteristics, see Appendix B, table B1. The following
+section corrects for these differences in order to compare outcomes for defendants who
+are similarly situated in terms of age, gender, and legal factors available through OBTS. 19
+Conviction Rates for Similarly Situated Defendants by Race/Ethnicity
+Using statistical methods that control for the confounding effects of differences between
+groups in age, gender, and legal factors, Hispanic individuals are estimated to be 3.6
+percent more likely to receive a conviction than whites. If this estimation had been 0
+percent instead of 3.6 percent, this would mean that age, gender, and legal factors
+predicted all of the differences in conviction rates by race/ethnicity. Applying the 3.6
+percent difference to the observed conviction rate of Hispanics of 87.3 percent, this
+would be equivalent to a conviction rate of 84.3 percent for whites with the same age,
+gender, and legal makeup as the Hispanic group (see figure 7).
+
+The statistical method estimated that conviction was 1.9 percent less likely for black
+individuals as compared to whites, and 0.01 percent more likely for Asian/PI individuals
+as compared to whites. The difference for Asian/PI individuals was not statistically
+significant. Using the same technique described above, figure 7 shows the differences in
+observed conviction rates and estimated conviction rates for similarly situated whites.
+
+
+
+
+
+
+
+
+
+19 Defendants may not be similarly situated based on other unobserved variables; “similarly situated” is an
+approximation based on available data.
+                                                                      14
+
+--- PAGE 17 ---
+
+Figure 7: Effect of Race/Ethnicity on Conviction Rate
+100%
+
+                  87.3%
+  90%
+                            84.3%                              84.4%
+                                                     82.8%                              82.7%     82.6%
+  80%
+
+  70%
+
+  60%
+
+  50%
+                      Hispanic                            Black                             Asian/PI
+            Observed % convicted
+            Estimated % convicted for a white group with the same legal and demographic features
+
+Felony Versus Misdemeanor Conviction Rate for Similarly Situated
+Defendants by Race/Ethnicity
+The effect of race/ethnicity on felony conviction rate was estimated using the same
+technique described above. The statistical method estimated that felony conviction was
+2.2 percent more likely for Hispanic individuals as compared to whites when controlling
+for age, gender, and legal factors. Black individuals were estimated to be 5.4 percent
+more likely to receive a felony conviction and Asian/PI individuals 1.5 percent less likely
+as compared to whites. The difference for Asian/PI individuals was not statistically
+significant. Figure 8 shows the differences in observed felony conviction rates and
+estimated felony conviction rates for similarly situated whites.
+
+                Figure 8: Effect of Race/Ethnicity on Felony
+                                        Conviction Rate
+  70%
+                                                         61.8%
+                                                                    58.6%
+                   57.8%
+  60%                         56.6%
+                                                                                               52.9%      53.7%
+  50%
+
+  40%
+
+  30%
+
+  20%
+                       Hispanic                                Black                               Asian/PI
+
+           Observed % felony conviction
+           Estimated % felony convicted for a white group with the same legal and demographic features
+
+
+
+
+
+                                                                15
+
+--- PAGE 18 ---
+
+Sentencing for Similarly Situated Individuals by Race/Ethnicity
+Again, using the same technique described above, figure 9 shows the differences in
+observed prison sentencing rates and estimated prison sentencing rates for similarly
+situated whites. The statistical method estimated that prison sentencing was 16.6 percent
+more likely for Hispanic individuals and 13.5 percent more likely for black individuals as
+compared to whites when controlling for age, gender, and legal factors. Asian/PI
+individuals were estimated to be 2.6 percent more likely to receive a prison sentence as
+compared to whites, but this difference was not statistically significant.
+
+
+                  Figure 9: Effect of Race/Ethnicty on Sentencing to Prison
+  50%
+  45%
+                                                                 40.3%
+  40%                37 .5%
+                                                                             35.5%
+  35%                             32.2%
+                                                                                                            29.3%
+                                                                                                                         28.3%
+  30%
+  25%
+  20%
+  15%
+  10%
+   5%
+   0%
+                          Hispanic                                      Black                                    Asian/PI
+                Observed % prison sentence
+                Estimated % prison sentence for a white group with the same legal and demographic features
+
+
+
+
+
+
+
+
+
+
+                                                                      16
+
+--- PAGE 19 ---
+
+Summary of Findings
+Legal factors such as the type of offense and the defendant’s prior criminal record exerted
+the strongest influence on conviction rate, felony versus misdemeanor conviction, and
+sentencing to prison. 20 More serious offenses and prior records were both associated with
+higher conviction rates, more felony versus misdemeanor convictions, and more prison
+sentences.
+After controlling for legal factors, the study found that defendant characteristics such as
+race/ethnicity, gender, and age are still significantly associated with rates of conviction,
+rates of felony versus misdemeanor convictions, and imposition of a prison versus an
+intermediate sentence.
+After controlling for all available legal and demographic factors:
+      •     Relative to black and white defendants, Hispanic defendants were more likely to
+            be convicted rather than be acquitted or have their cases dismissed;
+      •     White defendants were less likely to receive a felony versus a misdemeanor
+            conviction when compared to black and Hispanic defendants; and
+      •     Relative to whites, black and Hispanic individuals convicted of a felony were
+            more likely to receive a sentence to prison rather than an intermediate sentence.
+These findings are consistent with prior years’ reports. 21
+
+
+
+
+
+
+
+
+
+
+20 As determined by a comparison of McFadden pseudo R-squared values which estimate the relative
+contribution of each predictor to the overall predictive power of the statistical model. See Appendix B for
+more detail.
+21 See Appendix C.
+                                                                      17
+
+--- PAGE 20 ---
+
+Appendix A
+Penal Code section 1170.45:
+           The Judicial Council shall collect data on criminal cases statewide relating
+           to the disposition of those cases according to the race and ethnicity of the
+           defendant, and report annually thereon to the Legislature beginning no
+           later than January 1, 1999. It is the intent of the Legislature to appropriate
+           funds to the Judicial Council for this purpose.
+
+
+
+
+
+
+
+                                                                18
+
+--- PAGE 21 ---
+
+Appendix B
+
+This appendix contains a table (table B1) of the characteristics of felony defendants in the
+OBTS database and the regression results referred to in this report. Regression is a
+statistical process of determining the relationship between an outcome of interest and a
+set of predictors. The mathematical equation that is used to determine this relationship
+contains the predictors being examined and is referred to as a “model”.
+
+For conviction rate and level of conviction offense, the items included in the model were:
+
+      •     Prior criminal record;
+      •     Arrest offense type;
+      •     Number of arrest charges;
+      •     Age;
+      •     Gender;
+      •     Race;
+      •     DOJ offense hierarchy value for arrest offense;
+      •     Whether the arrest offense was serious; and
+      •     Whether the arrest offense was violent.
+
+For sentencing, the items included in the model were:
+      •     Prior criminal record;
+      •     Conviction offense type;
+      •     Number of convictions;
+      •     Age;
+      •     Gender;
+      •     Race;
+      •     DOJ offense hierarchy value for conviction offense;
+      •     Whether the conviction offense was serious; and
+      •     Whether the conviction offense was violent.
+
+Poisson regression was used with robust standard errors. Poisson regression is a specific
+type of regression ideal for estimating relative risk (the ratio of the probability of an
+outcome for one group over another), and robust standard errors ensure that the
+significance of the results can be accurately assessed.
+
+A likelihood ratio test was used to compare the model strength for each model with and
+without race/ethnicity. These tests demonstrate that a model which includes race as a
+predictor is significantly more predictive than a model without race. 22
+
+
+
+
+22 For each outcome p < 2.2e-16, indicating it is extremely unlikely to observe this difference by chance if
+the two models were equally predictive.
+
+                                                                      19
+
+--- PAGE 22 ---
+
+Table B1: Characteristics of Felony Defendants
+
+                                                        Total %          Asian/PI %            Black %           Hispanic %             White %
+All defendants                                                     --                  3.3             19.7                  43.3              33.7
+
+Outcome Variables
+Case Outcome
+    Acquittal or Dismissal                                    15.1                   17.3              17.2                  12.7              16.9
+    Conviction                                                84.9                   82.7              82.8                  87.3              83.1
+Conviction type (among convictions)
+    Misdemeanor                                               42.6                   47.1              38.2                  42.2              45.1
+    Felony                                                    57.4                   52.9              61.2                  57.8              54.9
+Sentence Outcome (among felonies)
+    Intermediate Sentence                                     65.1                   70.7              59.7                  62.5              71.7
+    Prison or Death                                           34.9                   29.3              40.3                  37.5              28.3
+
+Situational Variables
+Arrest Offense Type
+    Violent                                                   32.1                   27.4              38.6                  32.8              27.9
+    Property                                                  29.2                   29.2              27.1                  28.0              31.9
+    Drug                                                      15.0                   22.3              11.0                  14.4              17.5
+    Other                                                     23.8                   21.1              23.6                  24.8              22.7
+Arrest Offense Serious
+    Serious                                                     9.8                    8.8             11.2                  10.1                8.7
+    Nonserious                                                90.2                   91.2              88.8                  89.9              91.3
+Arrest Offense Violent
+    Violent                                                     7.9                    5.4             11.9                    8.0               5.6
+    Nonviolent                                                92.1                   94.6              88.1                  92.0              94.4
+Arrest Offense DOJ Hierarchy*
+     Average hierarchy value                                       0               0.006            -0.101                -0.007             0.068
+Prior Record
+    None                                                      10.8                   23.8                8.4                 11.2              10.5
+    Miscellaneous                                             64.6                   59.7              59.1                  66.5              65.8
+    Prior Prison                                              19.8                   14.5              25.2                  18.9              18.3
+    Lengthy record (before 1982)                                4.8                    2.0               7.3                   3.4               5.4
+
+Defendant Characteristics
+Gender
+    Male                                                      80.9                   80.9              80.7                  84.2              76.7
+    Female                                                    19.1                   19.1              19.3                  15.8              23.3
+Average Age                                                   34.0                   35.6              34.1                  31.8              36.5
+
+Number of Cases                                        165,533 †                   5,425           32,616                71,691            55,801
+
+* The DOJ produces a hierarchy of criminal codes with higher values representing less severe crimes. The
+variable has been scaled for ease of interpretability so that the overall mean hierarchy value is 0 and the standard
+deviation is 1. Negative values represent average hierarchy values more severe than the mean.
+† Excluding defendants of other races and genders, and those missing California Information and Identification
+numbers.
+
+
+                                                                    20
+
+--- PAGE 23 ---
+
+Table B2: Robust Poisson regression predicting conviction versus
+dismissal/acquittal
+                                                                        Estimate (Robust            Relative
+Variable                                                                                                           p †
+                                                                        Standard Error)             Risk
+(Intercept)                                                              -0.147   (0.006)               0.863         <2e-16 ***
+Prior record: Lengthy record (prior to 1982)                              0.054   (0.007)               1.055       3.78e-13 ***
+Prior record: Miscellaneous prior record                                  0.068   (0.004)               1.071         <2e-16 ***
+Prior record: Prior prison                                                0.095   (0.005)               1.099         <2e-16 ***
+Arrest offense type: Drug                                                -0.096   (0.004)               0.908         <2e-16 ***
+Arrest offense type: Other                                                0.011   (0.003)               1.011          0.0002 ***
+Arrest offense type: Violent                                             -0.082   (0.003)               0.921         <2e-16 ***
+Multiple arrest charges                                                  0.005  (0.0007)                1.005         <2e-16 ***
+Age                                                                      -0.002 (0.0001)                0.998         <2e-16 ***
+Gender: Female                                                           -0.026   (0.003)               0.974         <2e-16 ***
+Race/ethnicity: Asian/PI                                                  0.0006 (0.007)                1.001           0.926  ___
+Race/ethnicity: Black                                                    -0.020   (0.003)               0.981          2.7e-9 ***
+Race/ethnicity: Hispanic                                                  0.035   (0.002)               1.036         <2e-16 ***
+DOJ hierarchy (arrest offense, scaled)                                   -0.060   (0.002)               0.942         <2e-16 ***
+Serious (arrest offense)                                                  0.030   (0.004)               1.030       6.95e-13 ***
+Violent (arrest offense)                                                  0.0007 (0.004)                1.001            0.872   __
+n = 156,007
+Excluding those with outcomes other than acquitted/dismissed, intermediate sentence, or prison sentence,
+as well as those for whom Criminal Justice Information Services codes could not be matched to DOJ
+offense hierarchy.
+* p<0.05; ** p<0.01; *** p<0.001
+† p represents the probability that these results could be obtained by chance if that predictor did not have
+any predictive value. P-values below 0.05 are typically viewed as representing a “significant” result – that
+the estimate is unlikely to have occurred by chance if there were no true effect.
+
+
+
+Table B3: Pseudo R-squared results for model predicting conviction
+versus dismissal/acquittal
+Contribution for each variable calculated by taking the McFadden pseudo R-squared
+value for the full model and subtracting the McFadden pseudo R-squared value for a
+model without that variable. McFadden pseudo R-squared values are difficult to interpret
+individually, but the relative values give information about the relative contribution of
+each predictor to the overall predictive power of the model.
+
+
+
+
+
+
+
+                                                                21
+
+--- PAGE 24 ---
+
+PRIOR RECORD                                                                                        0.001291
+      ARREST OFFENSE TYPE                                               0.000683
+MULTIPLE ARREST CHARGES                0.000017
+                             AGE       0.000166
+                        GENDER         0.000042
+                            RACE         0.0002
+                    HIERARCHY                                                                0.000967
+                       SERIOUS         0.000025
+                       VIOLENT         0.00000001
+                                    0          0.0002        0.0004         0.0006        0.0008         0.001         0.0012        0.0014
+                                                            Variable contribution
+
+
+
+
+
+
+
+
+
+
+
+                                                                   22
+
+--- PAGE 25 ---
+
+Table B4: Robust Poisson regression predicting felony versus
+misdemeanor conviction
+                                                                       Estimate (Robust           Relative
+Variable                                                                                                          p †
+                                                                       Standard Error)            Risk
+(Intercept)                                                            -0.967    (0.010)              0.380          <2e-16 ***
+Prior record: Lengthy record (prior to 1982)                            0.353    (0.015)              1.424          <2e-16 ***
+Prior record: Miscellaneous prior record                                0.217    (0.010)              1.242          <2e-16 ***
+Prior record: Prior prison                                              0.461    (0.011)              1.586          <2e-16 ***
+Arrest offense type: Drug                                              -0.173    (0.008)              0.841          <2e-16 ***
+Arrest offense type: Other                                              0.013    (0.007)              1.013          0.0623     _
+Arrest offense type: Violent                                           -0.462    (0.008)              0.630          <2e-16 ***
+Multiple arrest charges                                                -0.003    (0.002)              0.997          0.0773     _
+Age                                                                    -0.003  (0.0002)               0.997          <2e-16 ***
+Gender: Female                                                         -0.128    (0.007)              0.880          <2e-16 ***
+Race/ethnicity: Asian/PI                                               -0.015    (0.015)              0.985           0.318____
+Race/ethnicity: Black                                                   0.053    (0.007)              1.054       5.83e-15 ***
+Race/ethnicity: Hispanic                                                0.022    (0.006)              1.022        0.00017 **_
+DOJ hierarchy (arrest offense, scaled)                                 -1.144    (0.003)              0.319          <2e-16 ***
+Serious (arrest offense)                                                 0.291   (0.009)              1.338          <2e-16 ***
+Violent (arrest offense)                                                 0.389   (0.009)              1.475          <2e-16 ***
+n = 116,770
+Excluding those with missing data for type of conviction.
+* p<0.05; ** p<0.01; *** p<0.001
+† p represents the probability that these results could be obtained by chance if that predictor did not have
+any predictive value. P-values below 0.05 are typically viewed as representing a “significant” result – that
+the estimate is unlikely to have occurred by chance if there were no true effect.
+
+
+Table B5: Pseudo R-squared results for model predicting felony versus
+misdemeanor conviction
+
+                PRIOR RECORD                                         0.004862
+        ARREST OFFENSE TYPE                                                                             0.008518
+MULTIPLE ARREST CHARGES               0.000051
+                             AGE      0.000343
+                        GENDER        0.000689
+                           RACE       0.000116
+                    HIERARCHY                                                                                  0.009235
+                        SERIOUS                0.002522
+                        VIOLENT                            0.003733
+
+                                   0      0.001     0.002    0.003     0.004    0.005    0.006     0.007    0.008     0.009     0.01
+
+                                                         Variable contribution
+
+
+
+
+
+                                                                23
+
+--- PAGE 26 ---
+
+Table B6: Robust Poisson regression predicting prison sentence versus
+intermediate sentence
+                                                                            Estimate (Robust               Relative
+                                                                                                                            p †
+                                                                            Standard Error)                Risk
+(Intercept)                                                                   -2.129    (0.033)                 0.119           <2e-16 ***
+Prior record: Lengthy record (prior to 1982)                                   0.946    (0.035)                 2.575           <2e-16 ***
+Prior record: Miscellaneous prior record                                       0.394    (0.027)                 1.483           <2e-16 ***
+Prior record: Prior prison                                                     1.254    (0.026)                 3.505           <2e-16 ***
+Conviction offense type: Drug                                                 -0.130    (0.021)                 0.878        3.34e-10 ***
+Conviction offense type: Other                                                 0.446    (0.014)                 1.562           <2e-16 ***
+Conviction offense type: Violent                                               0.349    (0.015)                 1.418           <2e-16 ***
+Multiple convictions                                                           0.077    (0.003)                 1.080           <2e-16 ***
+Age                                                                           -0.006  (0.0005)                  0.994           <2e-16 ***
+Gender: Female                                                                -0.611    (0.022)                 0.543           <2e-16 ***
+Race/ethnicity: Asian/PI                                                       0.025    (0.034)                 1.026             0.451 ___
+Race/ethnicity: Black                                                          0.127    (0.014)                 1.135           <2e-16 ***
+Race/ethnicity: Hispanic                                                       0.153    (0.012)                 1.166           <2e-16 ***
+DOJ hierarchy (arrest offense, scaled)                                        -0.176    (0.008)                 0.839           <2e-16 ***
+Serious (arrest offense)                                                       0.148    (0.016)                 1.160           <2e-16 ***
+Violent (arrest offense)                                                       0.362    (0.015)                 1.436           <2e-16 ***
+n = 69,301
+* p<0.05; ** p<0.01; *** p<0.001
+† p represents the probability that these results could be obtained by chance if that predictor did not have
+any predictive value. P-values below 0.05 are typically viewed as representing a “significant” result – that
+the estimate is unlikely to have occurred by chance if there were no true effect.
+
+
+Table B7: Pseudo R-squared results for model predicting prison versus
+intermediate sentence
+
+                 PRIOR RECORD                                                                                          0.041446
+  CONVICTION OFFENSE TYPE                     0.009343
+      MULTIPLE CONVICTIONS              0.003116
+                               AGE      0.000686
+                         GENDER         0.006705
+                             RACE       0.001
+                      HIERARCHY         0.004276
+                         SERIOUS        0.001467
+                         VIOLENT        0.003948
+
+                                      0       0.005       0.01       0.015       0.02      0.025        0.03      0.035       0.04       0.045
+
+                                                              Variable contribution
+
+
+
+
+
+
+                                                                      24
+
+--- PAGE 27 ---
+
+Appendix C
+
+Descriptive data from previous years’ reports 23 (compiled in figures C1 and C2) suggest that
+the trends found in this year’s report are consistent with that of prior years. 24 Additional
+research is needed to gain a clearer understanding of what is driving these trends.
+
+                  Figure C1: Conviction rate by race/ethnic group and year
+
+                                          Asian/PI             Black            Hispanic             White
+         88%
+         87%
+         86%
+         85%
+         84%
+         83%
+         82%
+         81%
+         80%
+         79%
+         78%
+              2010             2 011            2 012            2 013            2 014            2 015            2 016            2 017
+                                                                Year of OBTS data
+
+
+                      Figure C2: Prison sentence rate by race/ethnic group
+                                                               and year
+
+                                          Asian/PI             Black            Hispanic             White
+
+         30%
+
+         25%
+
+         20%
+
+         15%
+
+         10%
+
+          5%
+
+          0%
+              2010             2 011            2 012            2 013            2 014            2 015            2 016            2 017
+                                                                Year of OBTS data
+
+    Note: These graphs show overall percentages, not controlling for prior record, offense features, age, or gender.
+    Data not available for calendar year 2011.
+
+23 For figure C2, the prison sentence rate is out of all convicted defendants, not solely those charged with
+felonies, in order to be consistent with previous years’ analyses.
+24 Felony versus misdemeanor conviction charge is not graphed because recent years’ reports did not
+analyze this outcome.
+
+                                                                      25
+
+Percent of defendants convicted
+
+Percent of convicted sentenced to prison
+
+--- PAGE 28 ---
+
+Appendix D
+The analyses presented in this report represent average differences across each
+racial/ethnic group. The following charts show the more nuanced patterns of outcomes
+broken down by race/ethnicity, prior criminal record, and arrest offense type. Since the
+numbers for Asian/PI defendants are comparatively small, caution should be used in
+interpreting the subsetted percentages visualized below.
+These graphs show the observed percentages, not controlling for prior record, arrest
+offense, number of arrest charges, age, or gender. “Other felony” type is not shown due
+to the lack of interpretability of such a broad category of offenses.
+
+
+
+
+
+
+
+
+                                                                      26
+
+--- PAGE 29 ---
+
+Figure D1a. Arrest Offense Type: Violent
+
+                                              Percent convicted
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+                                                                                                89%
+                                                                      87%                                     88%     87%
+90%
+                                                                             84%                       84%
+                                                       83%
+                              82%                              82%
+                                     76%
+80%                   74%
+               74%
+
+70%
+
+60%
+
+50%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+                             Figure D1b. Arrest Offense Type: Drug
+
+                                              Percent convicted
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+                                                                                                89%
+                                                                                                              87%
+90%                                                                                                    85%
+                                                                      82%                                             82%
+                                                       78%     79%
+                      78%                                                    78%
+80%
+                              74%
+               71%
+                                     70%
+70%
+
+60%
+
+50%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+                              Figure D1c. Arrest Offense Type: Property
+
+                                                   Percent convicted
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+                                                                                                92%           91%
+                                                                      91%
+                                                       88%                                                            88%
+                                                                             87%                       87%
+90%                                                            86%
+               83%            83%
+                      82%
+                                     80%
+80%
+
+70%
+
+60%
+
+50%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+
+
+
+                                                        27
+
+Percent convicted
+
+Percent convicted
+
+Percent convicted
+
+--- PAGE 30 ---
+
+Figure D2a: Arrest Offense Type: Violent
+
+              Percent of convicted defendants with felony conviction
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+90%
+
+80%                                                                                                           73%
+                                                                                                69%    70%
+                                                                                                                      67%
+70%
+                                                               59%
+60%                                                                   53%
+                      52%
+                                                       48%                   48%
+50%                           43%
+                                     39%
+               37%
+40%
+
+30%
+
+20%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+                             Figure D2b: Arrest Offense Type: Drug
+
+              Percent of convicted defendants with felony conviction
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+90%
+
+80%
+                                                                                                       70%
+                                                                                                              67%
+                                                                                                64%
+70%
+                                                                                                                      60%
+                                                               57%
+                              55%
+60%                                                                   54%
+                                                       49%
+                      46%            47%                                     47%
+50%
+
+40%
+               27%
+30%
+
+20%
+                    No prior record                   Miscellaneous prior record                      Prior prison
+
+
+                          Figure D2c: Arrest Offense Type: Property
+
+              Percent of convicted defendants with felony conviction
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+90%
+                                                                                                75%
+80%                                                                                                           72%     72%
+                                                                                                       71%
+70%
+                                                       61%     62%    60%    60%
+60%                                  52%
+                      49%     48%
+               45%
+50%
+
+40%
+
+30%
+
+20%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+
+
+
+                                                        28
+
+Percent felony conviction
+
+Percent felony conviction
+
+Percent felony conviction
+
+--- PAGE 31 ---
+
+Figure D3a: Arrest Offense Type: Violent
+
+       Percent of felony convicted defendants given a prison sentence
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+                                                                                                              77%
+80%                                                                                             72%    73%
+                                                                                                                      67%
+
+60%
+                                                               41%    42%
+40%                   31%     32%                      31%
+                                                                             29%
+               27%                   26%
+
+20%
+
+  0%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+                             Figure D3b: Arrest Offense Type: Drug
+
+       Percent of felony convicted defendants given a prison sentence
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+80%
+                                                                                                62%
+                                                                                                              54%
+60%
+                                                                                                                      48%
+                                                                                                       38%
+40%
+                                                       17%            18%
+                                                               14%           13%
+20%
+                       5%     5%
+                2%                    2%
+  0%
+                    No prior record                   Miscellaneous prior record                       Prior prison
+
+
+                          Figure D3c: Arrest Offense Type: Property
+
+         Percent of felony convicted defendants given prison sentence
+
+                                        Asian/PI       Black     Hispanic       White
+
+100%
+
+80%
+
+                                                                                                       55%
+60%                                                                                             53%           52%
+                                                                                                                      48%
+
+40%
+                                                               21%
+                                                                      17%
+               13%                                     15%                   15%
+20%
+                       6%     7%      6%
+
+  0%
+                    No prior record                      Miscellaneous priors                          Prior prison
+
+
+
+
+
+                                                        29
+
+Percent given prison sentence
+
+Percent given prison sentence
+
+Percent given prison sentence

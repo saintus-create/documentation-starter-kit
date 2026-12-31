@@ -1,0 +1,1283 @@
+Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2009
+Year: 2009
+Source: Judicial Council of California
+Official/source PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/crimcases-race0110.pdf
+Source record: https://agencyreports.ca.gov/report/5339
+PDF pages: 27
+SHA-256: 1b1afb57eccb9f00f5c260388b3c1acd3a3209288e73b6b5ebc0f02d36089347
+Extraction: PyMuPDF text; OCR fallback on 5 sparse pages.
+Note: page markers preserve the original PDF page sequence.
+
+
+--- PAGE 1 ---
+
+Judicial Council of California
+ADMINISTRATIVE OFFICE OF THE COURTS
+
+455 Golden Gate Avenue * San Francisco, California 94102-3688
+Telephone 415-865-4200 + Fax 415-865-4205 + TDD 415-865.4272
+
+RONALD M, GEORGE WILLIAM C. VICKREY
+Chief Justice of California Administrative Director of the Counts
+Chait of the judicial Council
+
+RONALD G. OVERHOLT
+Chief Deputy Director
+
+February 26, 2010
+
+Ms. Diane F. Boyer-Vine
+Legislative Counsel
+
+State of California
+
+State Capitol, Room 3021
+Sacramento, California 95814
+
+Mr. Gregory P. Schmidt
+Secretary of the Senate
+
+State Capitol, Room 400
+Sacramento, California 95814
+
+Mr. E. Dotson Wilson
+
+Chief Clerk of the Assembly
+State Capitol, Room 3196
+Sacramento, California 95814
+
+Re: Report to the Legislature on the Disposition of Criminal Cases According to the Race and
+Ethnicity of the Defendant required by Penal Code section 1170.45.
+
+Dear Ms. Boyer-Vine, Mr. Schmidt, and Mr. Wilson:
+
+As required annually by Penal Code section 1170.45, enclosed is the 2009 Judicial Council
+report on the statewide disposition of criminal cases according to the race and ethnicity of the
+defendant.
+
+--- PAGE 2 ---
+
+February 26, 2010
+Page 2
+
+Report Process
+
+For this annual report, the Office of Court Research of the Administrative Office of the Courts
+(AOC) analyzes felony case disposition data from the California Department of Justice’s (DOJ’s)
+Offender-Based Transaction Statistics (OBTS) report file. The data used in the report come from
+the most recent year for which complete annual data are available. The 2009 report uses data
+from 2007.
+
+The Criminal Justice Statistics Center of the DOJ is responsible for maintaining the OBTS report
+file, which tracks the processing of each individual offender from the point of entry into the
+criminal justice system to the point of exit. OBTS data are based on the year of disposition
+regardless of when the felony arrest occurred and may be reported a year or more after the arrest.
+
+The OBTS data set from 2007 includes the records of 332,647 persons arrested for felony-level
+offenses in or before calendar year 2007 and whose dispositions occurred in 2007.
+
+The analysis for the report is based on sentencing information reported to the DOJ that is
+organized into three broad sentence classifications: acquittal or dismissal, intermediate sanctions,
+and a sentence of prison. The major findings of the research are discussed below.
+
+Limitations of the Findings
+
+A sentencing outcome is the consequence of many intermediate and interdependent steps within
+the criminal justice system, from arrest to sentencing. Therefore, sentencing outcomes involve a
+variety of factors external to the courts, such as local law enforcement policies or district
+attorneys’ charging and plea practices. Under California’s determinate sentencing law,
+sentencing itself is among the least discretionary stages in the adjudication of a criminal case.
+
+Because the data set includes some information on prior record and type of offense, it is possible
+to control statistically for these variables to ensure that differences in disposition are not
+attributable to the defendant’s prior record or the severity of the offense. At the same time, the
+absence of data on sentence length and on specific type of prior record limits the conclusions one
+can confidently make about any observed differences in sentencing by race or ethnicity of the
+defendant. More detailed information in these categories would allow for greater statistical
+control over a wider array of factors and thus a more precise comparison of sentencing outcomes
+for distinct racial and ethnic groups than is possible here. As a result, the findings contained in
+this report cannot be used on their own as an indication of bias or to identify the cause of
+differences in sentences within the California criminal justice system.
+
+--- PAGE 3 ---
+
+February 26, 2010
+Page 3
+
+Findings
+The 2009 report to the Legislature includes the following findings:
+
+e When controlling for prior record and type of offense, there were no consistent patterns
+in the type of sentence. In other words, no single racial/ethnic group systematically
+received the most or least severe type of sentence.
+
+e Although the data available for this analysis indicate differences in sentencing across
+racial/ethnic groups, the general patterns of sentencing appear consistent with what one
+would hope for from the justice system. Across all racial/ethnic groups, defendants with
+no prior criminal history are the least likely to be sentenced to prison while defendants
+with one or more prior prison commitments are the most likely to be sentenced to prison.
+
+If you have any questions related to this report, please contact Dag MacLeod, manager of the
+AOC Office of Court Research, at 415-865-7660.
+
+Sincerely,
+
+ne
+
+William C. Vickrey }
+
+Administrative Director of the Courts
+
+WCV/DM/sh
+Enclosures
+cc: Members of the Judicial Council
+Members of the Judicial Council Criminal Law Advisory Committee
+Ronald G. Overholt, Chief Deputy Director, Administrative Office of the Courts
+Sheila Calabro, Regional Administrative Director, AOC Southern Region
+Jody Patel, Regional Administrative Director, AOC Northern Central Region
+Christine Patton, Regional Administrative Director, AOC Bay Area/Northern Coastal Region
+Curtis L. Child, Director, AOC Office of Governmental Affairs
+Judicial Administration Library
+
+--- PAGE 4 ---
+
+Disposition of
+
+Criminal Cases
+
+According to the
+
+Race and
+
+Ethnicity of the
+
+Defendant
+
+2009 REPORT TO THE CALIFORNIA
+LEGISLATURE AS REQUIRED BY PENAL
+CODE SECTION 1170.45
+
+--- PAGE 5 ---
+
+This report has been prepared and submitted to the California Legislature as required by
+Penal Code section 1170.45.
+
+Copyright © 2010 by Judicial Council of California/Administrative Office of the Courts.
+All rights reserved.
+
+Except as permitted under the Copyright Act of 1976 and as otherwise expressly
+provided herein, no part of this publication may be reproduced in any form or by any
+means, electronic or mechanical, including the use of information storage and retrieval
+systems, without permission in writing from the copyright holder. Permission is hereby
+granted to nonprofit institutions to reproduce and distribute this publication for education
+purposes if the copies credit the copyright holder.
+
+Please address inquiries to:
+
+Judicial Council of California
+Administrative Office of the Courts
+Office of Court Research
+455 Golden Gate Avenue
+San Francisco, California 94102-3688
+
+
+
+
+
+Printed on recycled and recyclable paper.
+
+--- PAGE 6 ---
+
+Judicial Council of California
+               Administrative Office of the Courts
+
+                        Hon. Ronald M. George
+Chief Justice of California and Chair of the Judicial Council
+
+                          William C. Vickrey
+               Administrative Director of the Courts
+
+                            Kenneth L. Kann
+      Director, AOC Executive Office Programs Division
+
+
+                           Primary Authors
+                       Dag MacLeod, Manager
+           Kevin O’Connell, Senior Research Analyst
+            AOC Executive Office Programs Division
+                       Office of Court Research
+
+--- PAGE 7 ---
+
+
+
+--- PAGE 8 ---
+
+Background
+
+In 1997 the California Legislature enacted Penal Code section 1170.45, which directs the
+Judicial Council to report annually on the disposition of criminal cases statewide
+according to the race and ethnicity of the defendants. The appendix of this report includes
+the complete text of section 1170.45.
+
+The Administrative Office of the Courts (AOC), Office of Court Research, analyzed
+felony cases for this study although the statute does not specify the types of criminal
+cases to be studied. The data used in the analysis are from 2007, the last year for which
+complete annual data are available from the California Department of Justice (DOJ).
+Throughout this report, the combined term race/ethnicity and the phrase race or ethnicity
+are employed to correspond to U.S. Census Bureau categorizations. 1
+
+Summary of Findings
+
+The critical question for any assessment of sentencing outcomes by race/ethnicity is the
+degree to which “similarly situated” offenders receive dissimilar sentences on the basis of
+race or ethnicity. In other words, to properly assess the impact of race and ethnicity in
+sentencing studies, it is imperative to control for any factors relevant to sentencing
+decisions (e.g., type of offense or prior record) to ensure that like defendants are being
+compared to one another. For example, one would expect that a defendant convicted of a
+more serious felony would receive a more severe sentence than a defendant convicted of
+a less serious felony. Similarly, one would expect that a defendant with a serious prior
+record would receive a more severe sentence than a defendant with no prior record who
+was convicted of the same crime.
+
+The primary focus of the study is an analysis of sentencing outcomes by the defendants’
+race/ethnicity. Controlling for prior record and type of offense, which dictate very
+specific sentences mandated by California’s sentencing laws, allows the authors to limit
+the spurious effects attributed to the race or ethnicity when comparing sentencing
+outcomes for defendants who were convicted of similar offenses and had similar criminal
+histories.
+
+When controlling for prior record and type of offense, the authors find no consistent
+patterns in the severity of sentence related to the defendants’ race/ethnicity. In other
+words, no single racial/ethnic group systematically receives the most severe type of
+sentence. However, within offense category (e.g., drug offenses or property offenses)
+
+
+1 In 1997 the Office of Management and Budget announced a revised standard for federal data on race and
+ethnicity. The revision established a minimum of five categories: Indian or Alaskan Native, Asian, black or
+African American, Native Hawaiian or other Pacific Islander (PI), and white. See U.S. Census Bureau,
+Population Division, Special Population Staff, www.census.gov/population/www/socdemo
+/race/racefactcb.html. Because of the small percentage of American Indian defendants in the data set used
+for this study, this group is included only in descriptive analyses. In addition, a combined category,
+Asian/Pacific Islander (Asian PI), is used in the analysis to refer to defendants of Asian or Native
+Hawaiian/other Pacific Islander ethnicity.
+
+                                                                       1
+
+--- PAGE 9 ---
+
+there are some statistically significant differences in the sentencing outcomes among the
+racial/ethnic groups.
+
+While this report looks at only a single year of data, it is important to note that reports
+from previous years have also shown a lack of systematic bias against any one group.
+Moreover, although some groups are treated less harshly in some case types and
+situations in a certain year, these findings vary from year to year. This suggests that
+identifying differential judicial treatment based on race or ethnicity depends on very
+specific contexts that require more study and resources.
+
+Limitations of the Findings
+
+The lack of data on sentence length and specific type of prior record limits the
+conclusions one can confidently make about any observed differences in sentencing
+related to race or ethnicity. More detailed information in these categories would enable
+control for a wider array of factors and thus a more precise comparison of sentencing
+outcomes for different racial and ethnic groups than is possible here. As a result, the
+findings contained in this report cannot be used on their own as an indication of bias or to
+identify the cause of differences in sentences within the California criminal justice
+system.
+
+In addition, it is important to keep in mind that a sentencing outcome is the consequence
+of many intermediate and interdependent steps within the criminal justice system. Studies
+of sentencing outcomes cannot take into account all factors such as federal policies (e.g.,
+border interdictions), local law enforcement policies, and district attorney charging and
+plea practices. Under California’s determinate sentencing law, sentencing itself is perhaps
+the least discretionary stage in the adjudication of a criminal case.
+
+An example that illustrates this important point is the manner in which most felony cases
+reach disposition in the California trial courts. In California, less than 2 percent of felony
+cases reach trial, and the majority of these are resolved by jury trial. Thus, the vast
+majority of felony cases statewide reach disposition before trial, mostly by plea
+agreements between defense counsel and the district attorney. The trial court judge must
+review and approve many plea agreements made between defense counsel and the district
+attorney; however, the sentences for these cases are not determined exclusively by the
+judge. The findings in this report therefore reflect sentencing outcomes for felony cases
+that are rarely, if ever, based on the unilateral discretion of a trial court judge.
+
+
+Another confounding factor is that within the 58 superior court jurisdictions in California,
+there may be important differences in charging practices, plea offerings, and court culture
+that are not captured by aggregated, statewide outcomes. Although the courts are unified
+by statewide statutes governing most aspects of criminal case management and
+processing, there will be subtle but meaningful differences between jurisdictions in the
+operation of the justice system and the counties’ population characteristics.
+
+In sum, the analysis looks at aggregated, statewide data, which necessarily obscure
+differences across county boundaries. A county-centric approach, in contrast, would look
+                                                                2
+
+--- PAGE 10 ---
+
+into factors across jurisdictions that contribute to differential treatment of criminal
+defendants.
+
+
+Data Source and Limitations
+
+Source of Data
+The Criminal Justice Statistics Center (CJSC) of the California Department of Justice is
+responsible for maintaining the Offender-Based Transaction Statistics (OBTS) report file,
+which tracks the processing of an individual offender from the point of entry into the
+criminal justice system to the point of exit. The data used for this study were obtained
+from the OBTS file.
+
+Two major source documents are combined to make up the OBTS file: (1) fingerprint
+cards (FD249), which represent official arrests, and (2) Disposition of Arrest and Court
+Action (JUS 8715) forms, which this report refers to as “dispositions.”
+
+Limitations
+CJSC documentation highlights the following limitations on the use of the OBTS data
+file:
+
+  •    OBTS data are based on the year of disposition regardless of when the felony arrest
+       occurred and therefore may be reported a year or more after the actual arrest.
+
+  •    The OBTS data do not include information about sentence length. Thus it is
+       impossible to assess the relative differences in sentences beyond categorical
+       distinctions (see diagram 1). While certain sentences may be categorically the
+       same—a sentence to prison, for example—they can vary considerably in severity as
+       measured by the length of the sentence.
+
+  •    Comparisons of county-level data should be made with caution since the level of
+       reporting may vary between jurisdictions and from year to year.
+
+  •    The data do not represent the total number of adult felony arrests or the total number
+       of dispositions during a given year.
+
+  •    Dispositions of adult felony arrests in state correctional institutions are excluded
+       from county-level totals.
+
+  •    Despite the underreporting of dispositions, CJSC is confident that the arrest
+       disposition data received provides an accurate general description of the statewide
+       processing of adult felony arrestees.
+
+  •    Only the final disposition of an arrest event is included in the OBTS file;
+       intermediate dispositions, such as diversion programs, suspended proceedings,
+       reopenings, retrials, and subsequent actions, are not included.
+
+  •    If a person is arrested for multiple offenses, the OBTS file contains only the most
+       serious offense based on the severity of possible punishment. If there are multiple
+
+
+                                                                3
+
+--- PAGE 11 ---
+
+court dispositions, the OBTS file contains only the most serious court disposition
+        and the associated offense.
+  •     Caution should be used when comparing conviction and nonconviction dispositions,
+        since DOJ budget constraints necessitated the processing of conviction dispositions
+        on the basis of priority.
+  •     Information on prior records is incomplete since it is computed only for “new
+        offenders”—those who had a first arrest after August 1982.
+
+
+Offender Profile
+
+The OBTS file for 2007 contains a total of 332,647 records of arrest for felony-level
+offenses in calendar year 2007 or earlier that were disposed in calendar year 2007. The
+proportion of dispositions has remained relatively constant with small changes. Diagram
+1 on the following page shows the number of dispositions at distinct case processing
+stages for the 332,647 OBTS felony dispositions in 2007.
+Regardless of race/ethnicity, court dispositions made up 84 percent of all dispositions,
+while dispositions by law enforcement agencies or the district attorney accounted for 16
+percent. Dispositions by law enforcement agencies include cases dropped for reasons
+such as insufficient evidence. The breakdown by race/ethnicity for this disposition type is
+found in table 1.
+
+
+                                    Table 1: Offenders Released by Law Enforcement
+                                                  Agencies or the District Attorney
+                                    Race/Ethnicity                        Number                 Percentage of
+                                                                          Released                   Releases
+                                    Asian PI                                        1,514                                3
+                                    White                                         15,355                               29
+                                    Black                                         13,377                               25
+                                    Hispanic                                      20,583                               39
+                                    American Indian                                    266                               1
+                                    Other                                           1,810                                3
+                                    Total                                         52,905                             100
+
+
+
+
+
+
+
+                                                                       4
+
+--- PAGE 12 ---
+
+Diagram 1: Numbers of Dispositions at Distinct Case-Processing Stages in OBTS
+
+
+
+
+
+
+
+
+                                                                      2007 OBTS
+
+                                                                    Felony arrests
+
+                                                                       N=332,647
+
+
+
+
+
+
+
+
+           Law enforcement/
+
+          prosecution release
+
+                dispositions
+                      (16%)
+
+                  N=52,905
+
+
+
+
+
+
+
+
+
+                                          Final court dispositions
+
+                                          N=279,742 (84%)
+
+                                                                                                                     Prison
+                                                                                                                     N=42,723 (18%)
+
+   Dismissed                                                      Convicted sentencing
+
+   N=43,089 (15%)                                                 N=231,014 (83%)                                    Probation and jail
+
+                                                                                                                     N=133,517 (58%)
+
+   Diversion dismissed                                            Acquitted
+                                                                                                                     Probation
+   N=4,836 (2%)                                                   N=671 (<1%)
+                                                                                                                     N=34,479 (15%)
+
+   Certified to juvenile                                          Other
+   N=46 (<1%)                                                     N=86 (<1%)                                         Jail
+
+                                                                                                                     N= 10,133 (4%)
+
+
+
+                                                                                                                     Fine
+                                                                                                                     N=3,452 (1%)
+
+
+                                                                                                                     Others
+                                                                                                                     N=6,710 (3%)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                    5
+
+--- PAGE 13 ---
+
+Demographics of Felony Defendants
+Following is a demographic profile of the population of felony defendants who received
+dispositions in 2007 and are documented in the OBTS file.
+
+Gender
+Males made up 79 percent of the defendants reported to have received dispositions in
+2007; females made up 21 percent (figure 1). These proportions are consistent with those
+reported by other agencies, such as the Bureau of Justice Statistics of the U.S. Department
+of Justice in its biannual Felony Sentences in State Courts study. At 79 percent, the
+proportion of felony defendants in the OBTS file who are male is much higher than the
+proportion of males in the general population of California, which is roughly 50 percent. 2
+
+                   Figure 1: Gender of Felony Defendants
+
+                                                          21%
+
+
+
+                                    79%
+
+                                        female                male
+
+
+Age
+The OBTS file contains the date of birth and date of disposition for each felony defendant.
+Values for “age” were calculated as “age at the time of disposition.” These values were
+classified into the following age categories used by the U.S. Department of Justice: ages
+14–19, 20–29, 30–39, 40–49, 50–59, and 60 or older. Persons aged 20–29 (42 percent)
+and 30–39 (27 percent) were arrested most frequently. Figure 2 shows the complete
+distribution by age of all felony defendants in the OBTS file.
+
+
+
+
+
+
+2 U.S. Census Bureau, Census 2000, Summary File 1, Table P5.
+                                                                       6
+
+--- PAGE 14 ---
+
+Figure 2: Age of Felony Defendants
+
+
+
+
+             age 14-19    age 20-29     age 30-39    age 40-49     age 50-59      Over 60
+
+
+Compared to the California population as a whole, persons aged 20–29 and 30–39 were
+arrested for felony-level offenses at a disproportionately high rate, whereas persons aged
+50–59 and 60 or older were arrested at a disproportionately low rate. Persons aged 14–19
+and 40–49 years were arrested at rates only slightly higher than indicated by their
+proportions in the general population. 3
+
+Race/Ethnicity
+Racial/ethnic data on criminal defendants were reclassified according to the categories
+used by the U.S. Census Bureau. These categories are identified as Asian/Pacific Islander
+(Asian PI), black, white, and Hispanic (figure 3). 4
+
+
+
+
+
+
+
+3 U.S. Census Bureau, Census 2000, Summary File 1, Table P13.
+4 Persons identified as “other/unknown” in the OBTS file were removed from the analysis.
+                                                                       7
+
+0
+
+0
+50,000
+
+
+100000
+
+
+150000
+Defendants
+
+--- PAGE 15 ---
+
+Figure 3: Race and Ethnicity of Felony Defendants
+
+
+                                                                   3%
+
+                                                                                  21%
+
+                                          41%
+
+
+
+                                                                            35%
+
+
+                                                     Asian                       Black
+                                                     White                       Hispanic
+
+
+Hispanics made up the largest percentage of reported felony defendants in 2007 (41
+percent), followed by whites (35 percent) and blacks (21 percent). Asian/Pacific Islanders
+(3 percent) represent only a small proportion of the 2007 felony arrest population.
+
+Blacks were arrested for felony-level offenses at rates significantly higher than their
+proportion in California’s population. Conversely, Asian/Pacific Islanders and whites were
+arrested at low rates compared to their proportions in California’s population. Hispanics
+were arrested at rates comparable to their proportion of the state’s population. 5
+
+Prior Criminal Record and Type of Offense
+
+Prior Criminal Record
+The OBTS file contains a field that identifies the type of prior record, if any, for each
+felony arrestee. Information is limited to whether the arrestee has prior prison
+commitments, a miscellaneous prior record, or no prior record (figure 4). A
+“miscellaneous” prior record pertains to a defendant with a criminal record that does not
+include a prior prison commitment.
+
+Information was missing in the prior record field for a significant percentage of records
+(13 percent). For the records containing valid information, about two-thirds (68 percent)
+had miscellaneous prior records while almost 12 percent had one or more prior prison
+commitments. The remaining 20 percent of felony arrestees in the OBTS file had no
+
+5 U.S. Census Bureau, Census 2000, Summary File 1, Matrices P1, P3, P4, P8, P9, P12, P13, P17, P18,
+P19, P20, P23, P27, P28, P33, PCT5, PCT8, PCT11, PCT15, H1, H3, H4, H5, H11, and H12.
+                                                                       8
+
+--- PAGE 16 ---
+
+identified prior records. In addition to these limitations, the reader is reminded that
+information on prior records is available only for those defendants who had a first arrest
+after August 1982.
+
+                Figure 4: Prior Record of Felony Defendants
+
+                                                    12%
+
+                                                              20%
+
+                                68%
+
+
+                          Prior Prison                        No Prior Record
+                          Miscellaneous Priors
+
+
+
+Offense Category
+For this analysis, offense data provided at the time of disposition in the OBTS file were
+reclassified into four major offense groupings: violent, property, drug, and other felony
+(figure 5). These groupings were based in large part on the categories used by the Bureau
+of Justice Statistics of the U.S. Department of Justice in its biannual Felony Sentences in
+State Courts study. Examples of the offenses included in the violent offense group are
+homicide, rape, robbery, and assault; offenses in the property offense group include
+burglary, theft, forgery, and arson; the drug offense group includes all felony-level drug
+offenses; and offenses in the other felony offense group include all weapons offenses and
+a range of other offenses such as vandalism and driving under the influence of drugs or
+alcohol (DUI).
+
+Thirty percent of the offenses at disposition were drug offenses, followed closely by
+property offenses (28 percent) and violent offenses (27 percent). The remaining offenses,
+classified as other felony offenses, accounted for 15 percent of all offenses in the OBTS
+file.
+
+
+
+
+
+
+                                                                    9
+
+--- PAGE 17 ---
+
+Figure 5: Arresting Crime of Felony Defendants
+
+                                                       15%
+                                 30%
+
+                                                               27%
+
+                                        28%
+
+
+                                      Other                   Violent
+                                      Property                Drug
+
+
+
+Sentencing Information
+The OBTS file provides two types of information regarding sentencing in felony cases: a
+broad sentence categorization (e.g., prison, jail, probation), referred to hereafter in this
+report as “severity of sentence,” and the type of sentence (e.g., felony, misdemeanor) for
+each conviction. As the file does not provide data on sentence length, we ranked the two
+types of available sentencing information as follows.
+
+Severity of Sentence
+For the severity-of-sentence variable, prison was considered the most severe and probation
+the least severe among possible sentences (figure 6). Defendants in the OBTS file whose
+sentence information was missing because they were acquitted or their cases were
+dismissed were classified in a new sentence category, “acquittal/dismissal.” To achieve
+sufficient sample sizes to make statistically sound comparisons, we used only the most
+frequently occurring sentence categories in this study. The following sentence categories
+represent less than 1 percent of the total and were excluded from analysis: “CRC
+(California Rehabilitation Center),” “CYA (California Youth Authority),” “death,” “prison
+term suspended,” and “other.”
+
+The percentages in Figure 6 were calculated without controlling for prior record or type of
+offense. Sixteen percent of the defendants arrested for felony-level offenses received
+prison sentences, while 51 percent received probation and jail. Lesser sentences—
+including jail, probation, and fine—were received in approximately 13 percent of the
+cases, while 19 percent of the defendants were either acquitted or had their cases
+dismissed.
+
+
+
+
+                                                                      10
+
+--- PAGE 18 ---
+
+Figure 6: Severity of Sentence
+
+                                                     13%
+
+                                                               16%
+                             51%
+
+                                                         19%
+
+
+                          Probation                          Prison
+                          Acquittal/Dismissed                Probation and Jail
+
+
+
+
+
+Findings
+
+Penal Code section 1170.45 mandates a report on the disposition of criminal cases
+according to the race/ethnicity of defendants. This analysis is based on sentencing
+information introduced in the preceding section: the severity of sentence (e.g., prison,
+jail, or probation).
+
+The analysis looks first at outcomes by the defendants’ race/ethnicity without controlling
+for a prior record or the type of offense. This is presented for illustrative purposes only.
+The second analysis controls for a prior record and the type of offense, thereby ensuring
+that a correlation between severity of offense and severity of sentence is not mistakenly
+interpreted as a correlation between severity of sentence and a defendant’s race or
+ethnicity.
+
+These analyses are the primary focus of this report. Controlling for the factors that dictate
+specific sentences mandated by California’s sentencing laws, we can begin to address the
+critical question for this mandated study—the degree to which similarly situated offenders
+receive dissimilar sentences on the basis of their race/ethnicity. All of the findings
+discussed in this report are statistically significant unless otherwise noted.
+
+Severity of Sentence
+Nonprison sentences (intermediate sanctions) pose the greatest challenge to the empirical
+study of sentencing. Even without information on length of sentence, for purposes of this
+study a prison sentence can easily be ranked as the most severe type of sentence among
+those contained in the OBTS file. Intermediate sanctions are harder to compare. The
+difficulty in comparison emerges because there is no single continuum along which all
+nonprison sentences can be arrayed or ranked. Moreover, intermediate sanctions are often
+
+                                                                     11
+
+--- PAGE 19 ---
+
+packaged (e.g., in the “probation and jail” category) to meet different combinations of
+offender risk and need, adding to the difficulty in ranking the sentence categories in order
+of severity. To address these issues, we have grouped all intermediate sanctions shown in
+figure 6—probation and jail, jail, probation, and fine—in a new sentence category called
+“intermediate sentence.” The categories of sentence severity used in all the analyses in this
+section are (in decreasing order of severity) prison, intermediate sentence, and
+acquittal/dismissal.
+
+Overall Results When Not Controlling for Prior Record or Type of Offense
+Figure 7 illustrates the proportion of defendants from each racial/ethnic group who
+received any one of the three severity-of-sentence outcomes. This figure does not control
+for prior record or type of offense.
+
+Black defendants arrested for felony-level offenses were the most likely among the
+racial/ethnic groups to receive prison sentences. Asians were the least likely to receive
+prison sentences. Asian/Pacific Islanders and whites were the most likely and blacks were
+the least likely to receive intermediate sentences (i.e., probation and jail or jail, probation,
+and fine). Hispanics were the least likely to have the charge acquitted or dismissed.
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                     12
+
+--- PAGE 20 ---
+
+Figure 7:  Severity of Sentence
+
+                                  Asian PI
+                                     White
+                        Prison
+                                      Black
+                                  Hispanic
+
+                                  Asian PI
+                                     White
+    Intermediate Sentence
+                                      Black
+                                  Hispanic
+
+                                  Asian PI
+                                     White
+     Acquittal or Dismissal
+                                      Black
+                                  Hispanic
+
+                                            0           20          40           60          80
+                                                            Percent of ethnicity
+
+
+
+These data are presented to illustrate the importance of controlling for factors relevant to
+sentencing, such as prison record and offense type, as the data presented here are not for
+arrestees “similarly situated.” Only by controlling for a prior record and the type of
+offense, which dictate specific sentences mandated by California’s sentencing laws, is it
+possible to be reasonably sure that sentencing outcomes are not spuriously attributed to
+the defendants’ race or ethnicity. These categorical controls allow for the comparison of
+sentencing outcomes for defendants convicted of similar offenses and having similar
+criminal histories.
+
+Overall Results When Controlling for Prior Record and Type of Offense
+The primary focus of this report is to analyze severity of sentence by defendants’
+race/ethnicity. As already stated, to properly assess the impact of race and ethnicity in
+sentencing studies, it is imperative to control for prior record and type of offense which
+dictate specific sentences mandated by California’s sentencing laws.
+
+The analysis of sentence severity that follows shows that when controlling for these
+factors, no single racial/ethnic group systematically received the most severe sentence.
+Within each offense category (e.g., drug offenses) there were statistically significant
+differences in the severity of sentences received among the racial/ethnic groups.
+
+As a reminder, in the analysis not controlling for a prior record and the type of offense
+(see figure 7), black defendants were more likely than defendants from the other
+racial/ethnic groups to receive prison sentences. In many of the later analyses controlling
+
+                                                    13
+
+--- PAGE 21 ---
+
+for prior record and type of offense, however, the effects of race on sentencing outcomes
+become more complex.
+
+The graphics and supporting text that follow focus on variations within three specific
+types of felony crimes – violent, property, drug – committed by offenders with similar
+prior records – no prior record, miscellaneous prior record, and one or more prison
+commitments (figures 8 through 10). These figures show that at the statewide level the
+relationships between racial / ethnic categories and legal indicators are volatile. In other
+words, no single group is systematically given more or less severe sentences than any
+other group. Even within some of the discrete categories there is not a tremendous
+amount of difference between groups for the specified outcome.
+
+In addition to the volatility of outcomes when controlling for similarly situated offenders,
+it should be noted that the difference in outcomes for any ethnic group is generally quite
+small—only a few percentage points in range from the highest to the lowest for specific
+outcomes and situations. These differences are highlighted in the explanation of the
+charts that follow.
+
+This analysis shows that both the type of crime and the offender’s prior criminal history
+are the dominant factors in determining sentences. Although each control is slightly
+different in its distribution and its effect on ethnic groups, we expect to see a strong
+positive correlation between the severity of sentence and the offender’s prior criminal
+history. Since this report looks at these relationships proportionally, increases in one type
+of sentence will correspond to decreases in other types of sentences.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                    14
+
+--- PAGE 22 ---
+
+Figure 8: Sentencing of Violent Crimes Controlling for Prior Record
+
+                                                                                              Looking first at sentences for violent
+                                                      No prior record
+                                                                                              felonies, we see thatamong those
+                             Asian PI
+                                                                                              offenders with no prior record, 5.6
+                               White
+                  Prison                                                                      percent were given prison terms, with
+                                Black
+                            Hispanic                                                          whites given prison terms least often
+
+                                                                                              and blacks most often. Asians and
+                             Asian PI
+                               White                                                          Pacific Islanders (PI) had their cases
+Intermediate Sentence
+                                Black
+                                                                                              acquitted or dismissed most often.
+                            Hispanic
+                                                                                              Hispanics were given intermediate
+
+                             Asian PI                                                         sanctions most often, with blacks
+
+                               White
+Acquittal or Dismissal                                                                        somewhat less likely to receive an
+                                Black
+                                                                                              intermediate sentence. This chart shows
+                            Hispanic
+
+                                                                                              that few first-time convictions for
+                                      0         20          40         60          80
+                                                                                              violent offenses result in prison terms.
+                                Percent of ethnicity
+
+
+                                                                                              As the prior record of the offender
+                                                   Miscellaneous priors
+                                                                                              increases in severity, the likelihood of
+
+                             Asian PI
+                                                                                              being sentenced to prison also increases,
+                               White
+                  Prison                                                                      regardless of ethnic group. The overall
+                                Black
+
+                            Hispanic                                                          incarceration rate went from 5.6 percent
+
+                                                                                              for offenders with no prior record to
+                             Asian PI
+                               White                                                          14.5 percent for defendants with
+Intermediate Sentence
+                                Black                                                         miscellaneous priors. Whites again
+                            Hispanic
+                                                                                              received relatively fewer prison
+
+                             Asian PI                                                         sentences. In this group, however,
+                               White
+Acquittal or Dismissal                                                                        blacks were more likely to be acquitted
+                                Black
+                                                                                              or have the case dismissed. Hispanics
+                            Hispanic
+
+                                                                                              were acquitted least often. Across ethnic
+                                      0         20          40         60          80
+                                                                                              groups, prison commitments rose while
+                                Percent of ethnicity
+                                                                                              intermediate sanctions fell.
+
+                                                                                              Looking at offenders with the most
+                                        One or more prior prison commitments
+                                                                                              serious prior records – those with one or
+                             Asian PI
+                                                                                              more prior prison commitments – we
+                               White
+                  Prison                                                                      see once again that the rate of
+                                Black
+                            Hispanic                                                          incarceration goes up. While 14.5
+
+                                                                                              percent of all offenders with
+                             Asian PI
+                               White                                                          miscellaneous priors were sentenced to
+Intermediate Sentence
+                                Black                                                         prison, 41.2 percent of offenders with
+
+                            Hispanic
+                                                                                              one or more prior prison commitment
+
+                             Asian PI                                                         were sentenced to prison. Within this
+
+                               White
+Acquittal or Dismissal                                                                        group, Hispanics were the most likely to
+                                Black
+                            Hispanic                                                          receive a prison term. Blacks in this
+
+                                                                                              group were acquitted or dismissed the
+                                      0       1 0      20       30        40       50
+                                                                                              most often.
+                                Percent of ethnicity
+
+
+
+
+                                                                             15
+
+--- PAGE 23 ---
+
+Figure 9: Sentencing of Property Crimes Controlling for Prior Record
+
+                                                                              Looking at sentencing for property offenses,
+                                             No prior record
+                                                                              we see that less than 2  percent of those with
+                        Asian PI
+                                                                              no prior record were sent to prison and that
+                          White
+               Prison                                                         the range across ethnic groups is quite small –
+                          Black
+                       Hispanic                                               at the high end, 2.1 percent of Asians PI were
+
+                                                                              sentenced to prison while, at the low end, 1.6
+                        Asian PI
+                          White                                               percent of Hispanics were sentenced to
+Intermediate Sentence
+                          Black
+                                                                              prison. It is noteworthy that the overall rate of
+                       Hispanic
+                                                                              sentencing to prison is about a third of the rate
+
+                        Asian PI
+                                                                              at which all defendants with no prior record
+                          White
+Acquittal or Dismissal                                                        were sent to prison for violent felonies. Over
+                          Black
+                       Hispanic                                               85 percent of all convictions for property
+
+                                                                              crimes led to intermediate sentences.
+                               0       20       40       60      80
+                           Percent of ethnicity                               Hispanics were the most likely to receive an
+
+                                                                              intermediate sentence and the least likely to
+
+                                                                              be acquitted or have their cases dismissed.
+
+                                                                              Consistent with violent felonies, as the prior
+                                          Miscellaneous priors
+                                                                              record of the offender increases, so does the
+                        Asian PI
+                                                                              likelihood of receiving a prison sentence for
+                          White
+               Prison
+                          Black                                               property crimes. Among those with
+
+                       Hispanic                                               miscellaneous priors, all groups were more
+
+                                                                              likely to receive a prison term though Asians
+                        Asian PI
+                          White                                               PI were somewhat less likely to receive a
+Intermediate Sentence
+                          Black
+                                                                              prison term. Whites were the least likely to
+                       Hispanic
+                                                                              receive intermediate sentences, while
+                        Asian PI
+                                                                              Hispanics were the least likely to be acquitted
+                          White
+Acquittal or Dismissal                                                        or have their cases dismissed.
+                          Black
+
+                       Hispanic
+
+                               0        20        40       60        80
+                           Percent of ethnicity
+
+
+                                                                              Blacks with one or more prior prison
+                                 One or more prior prison commitments
+                                                                              commitments were the least likely to be
+                        Asian PI
+                                                                              sentenced to prison for a property crime,
+                          White
+               Prison
+                          Black                                               while Hispanics were the most likely to
+
+                       Hispanic                                               receive a prison sentence. Blacks were also
+
+                                                                              the most likely to receive an intermediate
+                        Asian PI
+                          White                                               sentence and the most likely to be acquitted or
+Intermediate Sentence
+                          Black
+                                                                              have their cases dismissed for property
+                       Hispanic
+                                                                              crimes.
+                        Asian PI
+                          White
+Acquittal or Dismissal
+                          Black
+                       Hispanic
+
+                               0           20           40           60
+                           Percent of ethnicity
+
+
+
+                                                                     16
+
+--- PAGE 24 ---
+
+Figure 10: Sentencing of Drug Crimes Controlling for Prior Record
+
+                                                                                              Looking at felony drug offenses, we see that
+                                                      No prior record
+                                                                                              as with the other types of felonies,
+
+                             Asian PI
+                                                                                              defendants with no prior record were
+                               White
+                  Prison                                                                      sentenced to prison at a very low rate, just
+                                Black
+                            Hispanic                                                          over 3 percent. Hispanics and Asians PI had
+
+                                                                                              a slightly higher rate of incarceration than
+                             Asian PI
+                                                                                              the mean for drug offenses, while whites in
+                               White
+Intermediate Sentence
+                                Black                                                         this category were the least likely to receive
+
+                            Hispanic
+                                                                                              prison sentences. Asians PI and whites
+
+                             Asian PI                                                         received relatively more
+
+                               White                                                          acquittals/dismissals. When we look across
+Acquittal or Dismissal
+                                Black
+                                                                                              all case types, compared to other defendants
+                            Hispanic
+                                                                                              with no priors, acquittals/dismissals were the
+
+                                      0         20          40         60          80         most common in drug cases.
+                                Percent of ethnicity
+
+
+                                                                                              Among defendants with miscellaneous
+                                                   Miscellaneous priors
+                                                                                              priors, whites and Asians PI were less likely
+
+                             Asian PI
+                                                                                              to be sentenced to prison than blacks and
+                               White
+                  Prison                                                                      Hispanics. Asians PI, blacks, and Hispanics
+                                Black
+                            Hispanic                                                          were acquitted or had their cases dismissed
+
+                                                                                              at almost the same rate, while whites had
+                             Asian PI
+                                                                                              their cases dismissed or were acquitted
+                               White
+Intermediate Sentence
+                                Black                                                         slightly more often.
+
+                            Hispanic
+
+                             Asian PI
+                               White
+Acquittal or Dismissal
+                                Black
+                            Hispanic
+
+                                      0         20          40         60          80
+                                Percent of ethnicity
+
+
+                                                                                              Among defendants with one or more prior
+                                        One or more prior prison commitments
+                                                                                              prison commitments, Hispanics were
+                             Asian PI
+                                                                                              incarcerated at the highest rate for drug
+                               White
+                  Prison                                                                      offenses and whites at the lowest rate.
+                                Black
+                            Hispanic                                                          Whites received intermediate sentences more
+
+                                                                                              often than other racial/ethnic groups—more
+                             Asian PI
+                               White                                                          than 10 percentage points above the rate at
+Intermediate Sentence
+                                Black                                                         which Hispanics received intermediate
+                            Hispanic
+                                                                                              sentences. Asians PI with a prior record
+
+                             Asian PI                                                         including one or more prison commitments
+
+                               White                                                          were acquitted most often, while Hispanics
+Acquittal or Dismissal
+                                Black
+                                                                                              were acquitted or had their cases dismissed
+                            Hispanic
+                                                                                              least often.
+
+                                      0       10      20       30       40      50
+                                Percent of ethnicity
+
+
+                                                                                17
+
+--- PAGE 25 ---
+
+Conclusions
+
+When controlling for prior record and type of offense we identified statistically
+significant differences across racial/ethnic groups in patterns of sentencing but no
+consistent pattern in the severity of sentence related to the defendants’ race/ethnicity. No
+single racial/ethnic group systematically received the most or least severe type of
+sentence. However, within each of the offense categories and using the limited controls
+that are available to take into account the prior record of the defendants there were
+statistically significant differences in the sentencing outcomes among racial/ethnic
+groups.
+
+The lack of data on sentence length and on the specific type of prior records limits the
+conclusions that can confidently be made about any observed differences in sentencing
+based on race or ethnicity. Data on sentence length and specific type of prior record
+would allow for analysis controlling for a wider array of factors and a more precise
+comparison of sentencing outcomes for different racial and ethnic groups. As a result, the
+findings contained in this report cannot be used on their own as an indication of bias, or
+the lack thereof, in the California criminal justice system. The findings summarize only
+the broad sentencing information available in the OBTS file maintained by the California
+Department of Justice. Because of these limitations and those highlighted by CJSC, the
+reader should exercise caution in attempting to attribute causes for the observed
+differences in sentencing among racial/ethnic groups.
+
+
+
+
+
+
+
+
+
+
+
+                                            18
+
+--- PAGE 26 ---
+
+Appendix
+
+TEXT OF PENAL CODE SECTION 1170.45
+
+       Collection of Data and Report to the Legislature Relating to Disposition
+       According to Race and Ethnicity of Defendant.
+
+       The Judicial Council shall collect data on criminal cases statewide relating to the
+       disposition of those cases according to the race and ethnicity of the defendant,
+       and report annually thereon to the Legislature beginning no later than January 1,
+       1999. It is the intent of the Legislature to appropriate funds to the Judicial
+       Council for this purpose.
+
+
+
+
+
+
+
+
+
+
+
+                                                                      19
+
+--- PAGE 27 ---
+
