@@ -46,7 +46,7 @@ def extract(n_item):
             chunks, ocr_pages = [], []
             for pno, page in enumerate(doc, 1):
                 txt = page.get_text("text", sort=True).strip()
-                if len(re.sub(r"\\s+", "", txt)) < 35:
+                if len(re.sub(r"\s+", "", txt)) < 35:
                     pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
                     try:
                         ocr = subprocess.run(["tesseract", "stdin", "stdout", "--psm", "3"],
@@ -54,8 +54,8 @@ def extract(n_item):
                         txt = ocr.stdout.decode("utf-8", "replace").strip()
                         ocr_pages.append(pno)
                     except Exception as err:
-                        txt = txt + f"\\n[OCR ERROR: {err}]"
-                chunks.append(f"\\n\\n--- PAGE {pno} ---\\n\\n{txt}")
+                        txt = txt + f"\n[OCR ERROR: {err}]"
+                chunks.append(f"\n\n--- PAGE {pno} ---\\n\\n{txt}")
             header = [item["title"], f"Year: {item['year']}", f"Source: {item['source']}",
                 f"Official/source PDF: {item['url']}", f"Source record: {item.get('source_record', '')}",
                 f"PDF pages: {len(doc)}", f"SHA-256: {digest}",
@@ -76,7 +76,7 @@ def extract(n_item):
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
     summary = list(pool.map(extract, enumerate(records, 1)))
 summary.sort(key=lambda x: x["id"])
-(prior_path).write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+(prior_path).write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 failed = [x for x in summary if x["status"] != "extracted"]
 print(f"Finished: {len(summary)-len(failed)} extracted/present; {len(failed)} failed.", flush=True)
 if failed:
