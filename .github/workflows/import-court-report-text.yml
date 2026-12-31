@@ -39,5 +39,6 @@ jobs:
             echo "No extracted text changes."
           else
             git commit -m "Add searchable text for additional Judicial Council reports"
+            git pull --rebase origin main
             git push
           fi
