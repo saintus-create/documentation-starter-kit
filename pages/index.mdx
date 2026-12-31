@@ -1,7 +1,30 @@
 # California Courts Reports
 
-[Browse reports by subject](/reports)
+A searchable research library of reports published by the Judicial Council of California and the California courts.
 
-[Open the complete catalogue](/catalog)
+This site organizes source documents for direct reading, citation research, comparison across reporting years, and machine-assisted analysis. Report records are grouped by subject, with source links and extracted text where a text file has been prepared.
 
-[Browse searchable report text](/full-text)
+## Explore the collection
+
+- **[Report library](/reports)** — browse reports by subject area and open individual report records.
+- **[Complete catalogue](/catalog)** — search and browse the consolidated report index.
+- **[Searchable full text](/full-text)** — access extracted report text with page boundaries preserved.
+- **[Source discovery register](/discovery)** — review additional reports and source copies located beyond the original catalogue.
+- **[Extraction manifest](/manifest)** — inspect document-level extraction metadata and provenance.
+- **[About this collection](/about)** — scope, organization, and source methodology.
+
+## Machine-readable data
+
+The catalogue and supporting records are available in formats suitable for bulk retrieval and computational analysis:
+
+- [Catalogue (JSON)](https://github.com/saintus-create/documentation-starter-kit/blob/main/california-courts-reports/catalog.json)
+- [Catalogue (CSV)](https://github.com/saintus-create/documentation-starter-kit/blob/main/california-courts-reports/catalog.csv)
+- [Subject classifications (JSON)](https://github.com/saintus-create/documentation-starter-kit/blob/main/california-courts-reports/catalog-categories.json)
+- [Full-text extraction manifest (JSON)](https://github.com/saintus-create/documentation-starter-kit/blob/main/california-courts-reports/full-text/extraction-manifest.json)
+- [Full-text source directory](https://github.com/saintus-create/documentation-starter-kit/tree/main/california-courts-reports/full-text)
+
+## Using the source material
+
+Each extracted text file identifies its source document and retains page markers so that passages can be checked against the corresponding PDF page. The catalogue is a bibliographic index; the extraction manifest identifies which source documents have corresponding text files. A catalogue entry alone does not mean that a complete text transcription is available.
+
+For citation and verification, consult the report record and its identified source document. Use the JSON or CSV catalogue for structured analysis, and the text corpus for full-text searching.
