@@ -60,30 +60,6 @@
     "source_record": "https://agencyreports.ca.gov/report/5571"
   },
   {
-    "id": "2001-court-statistics-report",
-    "year": 2001,
-    "title": "Court Statistics Report: Statewide Caseload Trends FY 1990–91 through FY 1999–2000",
-    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2001.pdf",
-    "source": "Judicial Council of California",
-    "source_record": "https://agencyreports.ca.gov/report/5571"
-  },
-  {
-    "id": "2003-court-statistics-report",
-    "year": 2003,
-    "title": "Court Statistics Report: Statewide Caseload Trends FY 1992–93 through FY 2001–02",
-    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2003.pdf",
-    "source": "Judicial Council of California",
-    "source_record": "https://agencyreports.ca.gov/report/5571"
-  },
-  {
-    "id": "2004-court-statistics-report",
-    "year": 2004,
-    "title": "Court Statistics Report: Statewide Caseload Trends FY 1993–94 through FY 2002–03",
-    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2004.pdf",
-    "source": "Judicial Council of California",
-    "source_record": "https://agencyreports.ca.gov/report/5571"
-  },
-  {
     "id": "2005-court-statistics-report",
     "year": 2005,
     "title": "Court Statistics Report: Statewide Caseload Trends FY 1994–95 through FY 2003–04",
@@ -127,7 +103,7 @@
     "id": "2010-language-need-interpreter-use-study",
     "year": 2010,
     "title": "2010 Language Use and Interpreter Need in California Superior Court",
-    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/language-interpreterneed-10.pdf",
+    "url": "https://languageaccess.courts.ca.gov/sites/default/files/partners/default/2024-01/language-interpreterneed-10.pdf",
     "source": "Judicial Council of California",
     "source_record": "https://agencyreports.ca.gov/report/5035"
   },
@@ -295,7 +271,7 @@
     "id": "2022-criminal-case-dispositions-race-ethnicity",
     "year": 2022,
     "title": "Disposition of Criminal Cases According to the Race and Ethnicity of the Defendant, 2022 (published November 2024)",
-    "url": "https://www4.courts.ca.gov/documents/lr-2024-criminal-dispositions-by-race-ethnicity-1170.45.pdf",
+    "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2024-criminal-dispositions-race-ethnicity-117045.pdf",
     "source": "Judicial Council of California",
     "source_record": "https://agencyreports.ca.gov/report/5339"
   },
@@ -330,5 +306,45 @@
     "url": "https://courts.ca.gov/system/files/legislative-reports/lr-2025-criminal-dispositions-race-ethnicity-117045.pdf",
     "source": "Judicial Council of California",
     "source_record": "https://agencyreports.ca.gov/report/5339"
+  },
+  {
+    "id": "2007-california-courts-self-help-centers",
+    "year": 2007,
+    "title": "California Courts Self-Help Centers: Report to the Legislature",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/rpt_leg_self_help.pdf",
+    "source": "Judicial Council of California",
+    "source_record": "https://courts.ca.gov/programs-initiatives/families-and-children/publications"
+  },
+  {
+    "id": "2003-integrating-self-represented-litigants-action-plans",
+    "year": 2003,
+    "title": "A Report and Analysis of Action Plans Throughout California: Integrating Services for Self-Represented Litigants into the Court System",
+    "url": "https://legalaidresearch.org/wp-content/uploads/2020/01/selfreplitsrept.pdf",
+    "source": "Judicial Council of California; independent full-text mirror",
+    "source_record": "https://www.library.ca.gov/"
+  },
+  {
+    "id": "2001-court-interpreters-program-usage",
+    "year": 2001,
+    "title": "Court Interpreters Program Interpreter Usage Report",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/cip-usage1201.pdf",
+    "source": "Judicial Council of California",
+    "source_record": "https://courts.ca.gov/news-reference/reports-publications/reports-legislature"
+  },
+  {
+    "id": "2002-use-of-interpreters-california-courts",
+    "year": 2002,
+    "title": "Use of Interpreters in the California Courts",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/interpreters-use1202.pdf",
+    "source": "Judicial Council of California",
+    "source_record": "https://courts.ca.gov/news-reference/reports-publications/reports-legislature"
+  },
+  {
+    "id": "2004-use-of-interpreters-california-courts",
+    "year": 2004,
+    "title": "A Report to the California Legislature on the Use of Interpreters in the California Courts",
+    "url": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/interpreters-fy0304.pdf",
+    "source": "Judicial Council of California",
+    "source_record": "https://courts.ca.gov/news-reference/reports-publications/reports-legislature"
   }
 ]
