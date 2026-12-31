@@ -1,6 +1,6 @@
 # California Courts Reports: complete source index
 
-**592 reports · 23,333 pages**
+**609 source records: 592 original catalogue reports + 17 unique additional reports · 23,333 pages counted in the original catalogue**
 
 Each record preserves the catalog ID, title, page count, report page, and official PDF link. The original PDFs remain hosted by the California Courts; this manifest does not claim to mirror their binary contents.
 
