@@ -131,7 +131,7 @@ These reports were located through the Judicial Branch publication catalogue, th
 
 ### A Report and Analysis of Action Plans Throughout California: Integrating Services for Self-Represented Litigants into the Court System (June 2003)
 - **Full-text PDF mirror:** https://legalaidresearch.org/wp-content/uploads/2020/01/selfreplitsrept.pdf
-- The California State Publications register identifies the Judicial Council of California, Administrative Office of the Courts, Center for Families, Children & the Courts as authoring institution and records the report as an 81-page June 2003 publication. The report's table of contents includes needs assessments, access to legal information, self-represented litigant surveys, court-staff surveys, and judicial surveys.
+- The California State Publications register identifies the Judicial Council of California, Administrative Office of the Courts, Center for Families, Children & the Courts as authoring institution and records an 81-page June 2003 publication. The recovered PDF mirror contains 138 PDF pages; that pagination discrepancy is preserved rather than silently reconciled. The report's table of contents includes needs assessments, access to legal information, self-represented litigant surveys, court-staff surveys, and judicial surveys.
 
 ### Court Interpreters Program Interpreter Usage Report (December 2001)
 - **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/cip-usage1201.pdf
