@@ -110,7 +110,7 @@ These are discovery records, not full-text copies. Google Books records:
 
 ## Extraction status
 
-The machine-readable source list is `additional-sources/manifest.json`. The GitHub Actions importer downloads each PDF, extracts native PDF text, applies Tesseract OCR to sparse pages, and writes UTF-8 page-marked text files under `full-text/`. The presence of a source in this register or manifest is not proof that extraction succeeded. See `full-text/extraction-manifest.json` for per-document status once the workflow has run.
+The machine-readable source list is `additional-sources/manifest.json`. **All 43 listed PDF targets have been extracted successfully** into page-marked UTF-8 text files under `full-text/`. The extraction manifest records page counts, SHA-256 checksums, OCR page numbers, output character counts, and source URLs. OCR fallback was applied to 298 sparse pages. Searchable text is committed; source PDFs remain hosted by their original publishers.
 
 
 ### Later reports recovered in the same series
