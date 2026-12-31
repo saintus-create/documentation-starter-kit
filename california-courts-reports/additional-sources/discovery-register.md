@@ -1,0 +1,113 @@
+# Additional Judicial Council report discoveries
+
+This register records independently located sources added beyond the 592-entry source catalog. It distinguishes full reports available for extraction from bibliographic records and summaries. A record is not represented as full-text until a corresponding UTF-8 file exists under `full-text/`.
+
+## Historical annual reports recovered through the U.S. Department of Justice NCJRS
+
+### 1981 Judicial Council Report and Administrative Office Annual Report
+- **Length:** 268 pages.
+- **NCJRS record:** https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-part-1-1981-judicial-council-report
+- **PDF:** https://www.ojp.gov/sites/ojp/files/media/document/80841NCJRS.pdf
+- **Scope recorded by NCJRS:** Council activities for FY 1979–80; determinate sentencing practices; changes in superior-court trial dispositions and guilty pleas; court interpreter program; judicial statistics; court administration and procedural changes.
+- **Searchable abstract:** The NCJRS description reports that trial dispositions decreased and guilty pleas increased relative to total superior-court dispositions after implementation of the determinate sentencing law. It also describes the court interpreter program and notes that Spanish interpreters were used much more frequently than interpreters in other languages.
+
+### 1982 Judicial Council Report and Administrative Office Annual Report
+- **Length:** 255 pages.
+- **NCJRS record:** https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-1-1982-judicial-council-report-governor
+- **PDF:** https://www.ojp.gov/pdffiles1/Digitization/83990NCJRS.pdf
+- **Scope recorded by NCJRS:** Determinate sentencing law impact, court caseloads, appellate and trial-court statistics, court management and judicial administration.
+- **Searchable abstract:** NCJRS reports that the Judicial Council prepared 39 statistical reports on judgeship needs; court-management staff provided technical assistance to more than 50 trial courts; California courts reported 21,825 cases placed on arbitration hearing lists; and the Administrative Office was advised of 30 felony and four misdemeanor cases in which change-of-venue motions were granted in 1981.
+
+### 1983 Judicial Council Annual Report
+- **Length:** 257 pages.
+- **NCJRS record:** https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-annual-report-1983
+- **PDF:** https://www.ojp.gov/pdffiles1/Digitization/91190NCJRS.pdf
+- **Scope recorded by NCJRS:** 1982 judicial statistics for the Supreme Court, Courts of Appeal, superior courts, lower courts, and judicial assignments.
+- **Abstract topics:** Sentencing Practices Annual Report; reasons for reversal on appeal; judicial review of administrative action; judicial arbitration proposals; trial-court costs and revenues; Council projects and legislation; caseload and disposition tables.
+
+### 1987 Judicial Council Annual Report, Parts I and II
+- **Length:** 280 pages.
+- **NCJRS record:** https://www.ojp.gov/ncjrs/virtual-library/abstracts/judicial-council-california-annual-report-1987-part-i-and-part-ii
+- **PDF:** https://www.ojp.gov/pdffiles1/Digitization/106831NCJRS.pdf
+- **NCJRS currently supplies bibliographic metadata and a generic annual-report annotation.** The repository will only label its extracted text complete after the PDF importer succeeds and page-level text is checked.
+
+## Court Statistics Report series located in the California Agency Reports archive
+
+The California Agency Reports record for Article VI, section 6 identifies the Judicial Council's annual survey of judicial business and provides official PDF links for the following Court Statistics Reports:
+- 1998: https://courts.ca.gov/sites/default/files/courts/default/2024-12/cts1998.pdf
+- 1999: https://courts.ca.gov/sites/default/files/courts/default/2024-12/1999csr.pdf
+- 2000: https://courts.ca.gov/sites/default/files/courts/default/2024-12/2000csr.pdf
+- 2001: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2001.pdf
+- 2003: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2003.pdf
+- 2004: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2004.pdf
+- 2005: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2005.pdf
+- 2006: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2006.pdf
+- 2007: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2007.pdf
+- 2008: https://courts.ca.gov/sites/default/files/courts/default/2024-12/csr2008.pdf
+
+The 1998 volume describes a three-volume annual-report set and 10-year court workload data. The 2000 report explains that the series is prepared under article VI, section 6, and that its filing/disposition measures do not by themselves capture the differing workload impact of complex and simple cases. The Agency Reports archive is the series-level authority record: https://agencyreports.ca.gov/report/5571.
+
+## Language need and court interpreter reports
+
+The Government Code section 68563 Agency Reports record identifies the recurring Judicial Council series:
+- 1995, *Court Interpreter Services in the California Trial Courts*.
+- 2000, *Language Need and Interpreter Use Study*.
+- 2005, *Language Need and Interpreter Use Study*: https://courts.ca.gov/sites/default/files/courts/default/2024-12/2005languageneed.pdf
+- 2010, *Language Use and Interpreter Need in California Superior Court*: https://courts.ca.gov/sites/default/files/courts/default/2024-12/language-interpreterneed-10.pdf
+- 2015, *Language Need and Interpreter Use Study*: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2015-language-need-and-interpreter-use-study.pdf
+- 2020, *Language Need and Interpreter Use Study*: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2020-language-need-interpreter-use-study-gov68563.pdf
+- 2025, *Language Need and Interpreter Use Study*: https://courts.ca.gov/system/files/file/lr-2025-language-need-and-interpreter-use-study-gov-68563.pdf
+
+Series authority: https://agencyreports.ca.gov/report/5035.
+
+## Criminal case dispositions by race and ethnicity
+
+Penal Code section 1170.45 created an annual Judicial Council reporting series on statewide criminal-case dispositions by defendants' race and ethnicity. The California Agency Reports record supplies official PDF links for the reports included in the extraction manifest. The 2005 report states that it analyzes adult felony disposition data for 2003 and focuses on conviction, charge reduction, and incarceration. Its summary says offense type and seriousness, prior criminal record, and charge reduction exerted the strongest influence on the three processing outcomes. The 2015 Council agenda summary states that after controlling for prior record and offense type, no group systematically received the most severe sentence principally because of race/ethnicity, while small-to-moderate statistically significant differences remained within offense categories.
+
+Series authority and official report links: https://agencyreports.ca.gov/report/5339.
+
+## Self-help and family-law access reports
+
+### Family Law Information Centers: An Evaluation of Three Pilot Programs (March 2003)
+- PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/family-law-information-centers-march-2003.pdf
+- The report evaluates pilot centers in Los Angeles, Fresno, and Sutter counties. A later research summary reports that 93% of surveyed customers found the information helpful, 98% received helpful assistance completing forms, 87% better understood their cases, and 92% would seek help again. Judges reported that the centers helped expedite cases and save courtroom time.
+- Independent summary: https://legalaidresearch.org/2020/01/03/family-law-information-centers-an-evaluation-of-three-pilot-programs/
+
+### Equal Access Fund: A Report to the California Legislature (March 2005)
+- PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/equal-access-fund-march-2005.pdf
+- The report describes $10 million per year in funding, 99 nonprofit legal-aid providers, and the allocation of 90% of provider grants to direct free civil legal services. Its executive summary frames the fund as support for low-income, elderly, and disabled Californians facing civil legal problems, including domestic violence, elder abuse, housing, family support, and access to health care.
+
+### Model Self-Help Pilot Program: A Report to the Legislature (March 2005)
+- PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/model-self-help-pilot-program-march-2005.pdf
+- The report evaluates five pilot self-help-center models. The Judicial Council's summary describes family-law self-representation rates of 80%, tenant self-representation rates of 90%, and landlord self-representation rates of 34% in eviction cases.
+- Independent library record: https://atjlibrary.org/node/444/report-model-self-help-pilot-program-report-legislature-california-2005
+
+### California Courts Self-Help Centers (June 2007)
+- Identified in the Judicial Council's publications catalogue as a report to the Legislature on self-help. The publication listing is available at https://courts.ca.gov/programs-initiatives/families-and-children/publications. The exact PDF URL has not yet been confirmed and is therefore not represented as a downloaded document.
+
+## Pretrial bias mitigation
+
+### Bias Mitigation in Pretrial Processing (January 2023)
+- PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2023-bias-mitigation-pretrial-processing-pen-1320.35.pdf
+- Statutory authority: Penal Code section 1320.35.
+- The report makes four recommendations: examine potential bias at each pretrial decision point; support collaboration among justice-system partners; maintain resources for collecting, integrating, and improving partner data; and fund research consultation for tool adjustment and further bias analysis.
+- Agency record: https://agencyreports.ca.gov/report/45960.
+
+## Earlier annual-report volumes catalogued through Google Books
+
+Google Books exposes bibliographic records and partial indexed text for these Judicial Council annual-report volumes:
+- 1963 and 1965, *Biennial Report to the Governor and the Legislature*.
+- 1972, 1974, 1976, 1979, and 1980, *Judicial Council Report to the Governor and the Legislature; Annual Report of the Administrative Office of the California Courts*.
+
+These are discovery records, not full-text copies. Google Books records:
+- 1963: https://books.google.com/books?id=EsYoAQAAMAAJ
+- 1965: https://books.google.com/books/about/Biennial_Report_to_the_Governor_and_the.html?id=PB8iCMjGytgC
+- 1972: https://books.google.com/books/about/Judicial_Council_Report_to_the_Governor.html?hl=en&id=vmwpAQAAMAAJ&output=html_text
+- 1974: https://books.google.com/books?id=Am0pAQAAMAAJ
+- 1976: https://books.google.com/books?id=kW4pAQAAMAAJ
+- 1979: https://books.google.com/books?id=Fr5o3dodwWIC
+- 1980: https://books.google.com/books?id=Nm8pAQAAMAAJ
+
+## Extraction status
+
+The machine-readable source list is `additional-sources/manifest.json`. The GitHub Actions importer downloads each PDF, extracts native PDF text, applies Tesseract OCR to sparse pages, and writes UTF-8 page-marked text files under `full-text/`. The presence of a source in this register or manifest is not proof that extraction succeeded. See `full-text/extraction-manifest.json` for per-document status once the workflow has run.
