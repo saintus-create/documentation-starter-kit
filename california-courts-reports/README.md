@@ -9,7 +9,7 @@ The source PDFs are hosted by the California Courts. This initial commit records
 
 The independently recovered sources are organized in:
 
-- [Additional source manifest](additional-sources/manifest.json): machine-readable list of **39 additional report sources** with publication year, title, source, and direct PDF URL.
+- [Additional source manifest](additional-sources/manifest.json): machine-readable list of **41 additional report sources** with publication year, title, source, and direct PDF URL.
 - [Discovery register](additional-sources/discovery-register.md): source-by-source findings, archival records, series authorities, and clear distinctions between full-text sources and metadata-only discoveries.
 - [Full-text directory](full-text/): UTF-8 text files with page markers, generated from source PDFs. Native PDF text is extracted first; Tesseract OCR is applied to sparse pages.
 - [Extraction status](full-text/extraction-manifest.json): per-report page count, checksum, OCR page list, and extraction result, written by the importer.
