@@ -119,3 +119,30 @@ The machine-readable source list is `additional-sources/manifest.json`. The GitH
 - **2025 report (2014–2024 data):** The report analyzes 2,734,068 final dispositions of adult felony arrests from 2014 through 2024. It reports that 22.4% were dropped by law enforcement or prosecution before court filing; 77.6% proceeded to a court disposition. The report analyzes conviction, conviction-offense level, prison-sentencing rates, and prison-sentence length, with age, gender, criminal history, and current charges considered as factors. PDF: https://courts.ca.gov/system/files/legislative-reports/lr-2025-criminal-dispositions-race-ethnicity-117045.pdf
 
 The annual series authority remains https://agencyreports.ca.gov/report/5339. These report-specific facts are drawn from the Judicial Council report text and report summaries, not extrapolated to years not covered by those reports.
+
+
+## Additional full-PDF discoveries added after the first source pass
+
+These reports were located through the Judicial Branch publication catalogue, the Judicial Council's Reports to the Legislature index, and independent legal-aid/library mirrors. Their PDF URLs are confirmed and should be included in the next full-text extraction batch.
+
+### California Courts Self-Help Centers (June 2007)
+- **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/rpt_leg_self_help.pdf
+- Official cover identifies it as a report to the California Legislature, prepared by the Administrative Office of the Courts, Center for Families, Children & the Courts.
+
+### A Report and Analysis of Action Plans Throughout California: Integrating Services for Self-Represented Litigants into the Court System (June 2003)
+- **Full-text PDF mirror:** https://legalaidresearch.org/wp-content/uploads/2020/01/selfreplitsrept.pdf
+- The California State Publications register identifies the Judicial Council of California, Administrative Office of the Courts, Center for Families, Children & the Courts as authoring institution and records the report as an 81-page June 2003 publication. The report's table of contents includes needs assessments, access to legal information, self-represented litigant surveys, court-staff surveys, and judicial surveys.
+
+### Court Interpreters Program Interpreter Usage Report (December 2001)
+- **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/cip-usage1201.pdf
+- The report was transmitted to legislative budget committees under the Budget Act of 2001. Its stated scope includes interpreter-coordinator expenditures, certified and registered interpreters, and interpreters who were not registered or certified, including provisionally qualified interpreters.
+
+### Use of Interpreters in the California Courts (December 2002)
+- **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/interpreters-use1202.pdf
+- The Judicial Council Reports to the Legislature index lists this as a December 2002 report. The PDF's appendix describes interpreter expenditure data collected from 34 superior courts for FY 2002–2003, with separate reporting by language and interpreter certification status.
+
+### A Report to the California Legislature on the Use of Interpreters in the California Courts (December 2004)
+- **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/interpreters-fy0304.pdf
+- The report analyzes interpreter usage and expenditures in 40 courts for FY 2003–2004. It reports that Spanish accounted for more than $17 million, approximately 77% of contract per-diem interpreter expenditures in the 40-court analysis. It reports certified interpreters used in about 85% of contract per-diem interpretations statewide in the CIDCS data; usage varied substantially by language. It also documents delays when certified or registered interpreters could not be found and instances in which non-certified/non-registered court staff were used for interpreting tasks.
+
+The official Judicial Branch publication catalogue lists the 2007 self-help report, the 2003 action-plan report, the 2005 Model Self-Help Pilot Program report, the 2005 Equal Access Fund report, and the 2003 Family Law Information Centers evaluation together under self-represented litigants/self-help programs: https://courts.ca.gov/programs-initiatives/families-and-children/publications.
