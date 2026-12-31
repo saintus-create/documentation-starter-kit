@@ -1,4 +1,10 @@
 {
-  "index": "Reports",
-  "reports": "Subject Index"
+  "index": "Home",
+  "reports": "Report Library",
+  "catalog": "Complete Catalogue",
+  "full-text": "Searchable Full Text",
+  "discovery": "Source Discovery",
+  "manifest": "Extraction Manifest",
+  "about": "About the Collection",
+  "advanced": "Research & Data Access"
 }
