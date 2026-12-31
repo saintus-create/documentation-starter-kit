@@ -1,23 +1,16 @@
-# Nextra Docs Template 
+# California Courts Reports
 
-This is a template for creating documentation with [Nextra](https://nextra.site).
+A searchable research collection of California Judicial Council and California Courts reports.
 
-[**Live Demo →**](https://nextra-docs-template.vercel.app)
+The collection contains **607 catalogue records**: the original 592-report catalogue plus 15 additional unique reports recovered from independent archives and Judicial Council publication series.
 
-[![](.github/screenshot.png)](https://nextra-docs-template.vercel.app)
+The current extracted-text corpus contains **43 documents**, totaling **4,465 PDF pages** and **48,452,943 UTF-8 characters**. OCR fallback was applied to 298 sparse pages. These 43 extraction targets comprise 15 unique additions and 28 alternate source copies of reports already in the original catalogue.
 
-## Quick Start
+**Important:** the original 592 reports have not all been converted to searchable text. See the [full-text index](california-courts-reports/full-text/README.md) and [extraction manifest](california-courts-reports/full-text/extraction-manifest.json) for the exact completed set.
 
-Click the button to clone this repository and deploy it on Vercel:
-
-[![](https://vercel.com/button)](https://vercel.com/new/clone?s=https%3A%2F%2Fgithub.com%2Fshuding%2Fnextra-docs-template&showOptionalTeamCreation=false)
-
-## Local Development
-
-First, run `pnpm i` to install the dependencies.
-
-Then, run `pnpm dev` to start the development server and visit localhost:3000.
-
-## License
-
-This project is licensed under the MIT License.
+- [Research website source pages](pages/)
+- [Complete report catalogue](california-courts-reports/INDEX.md)
+- [Searchable full-text index](california-courts-reports/full-text/README.md)
+- [Discovery register](california-courts-reports/additional-sources/discovery-register.md)
+- [JSON catalogue](california-courts-reports/catalog.json)
+- [CSV catalogue](california-courts-reports/catalog.csv)
