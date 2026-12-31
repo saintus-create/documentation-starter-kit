@@ -111,3 +111,11 @@ These are discovery records, not full-text copies. Google Books records:
 ## Extraction status
 
 The machine-readable source list is `additional-sources/manifest.json`. The GitHub Actions importer downloads each PDF, extracts native PDF text, applies Tesseract OCR to sparse pages, and writes UTF-8 page-marked text files under `full-text/`. The presence of a source in this register or manifest is not proof that extraction succeeded. See `full-text/extraction-manifest.json` for per-document status once the workflow has run.
+
+
+### Later reports recovered in the same series
+
+- **2021 report (2020 felony-arrest data):** The Judicial Council analyzed conviction rates, conviction-offense level, prison-sentencing rates, and prison-sentence length. The report summary states that legal factors primarily drove outcomes, while race/ethnicity also had a significant effect on conviction, conviction-offense level, and prison-sentencing rates, but not sentence length. It reports that, relative to similarly situated White individuals, Hispanic individuals were 4 percentage points more likely and Black individuals 2.6 percentage points more likely to receive a prison sentence. PDF: https://courts.ca.gov/sites/default/files/courts/default/2024-12/lr-2021-criminal-dispositions-by-race-ethnicity_pc1170_45.pdf
+- **2025 report (2014–2024 data):** The report analyzes 2,734,068 final dispositions of adult felony arrests from 2014 through 2024. It reports that 22.4% were dropped by law enforcement or prosecution before court filing; 77.6% proceeded to a court disposition. The report analyzes conviction, conviction-offense level, prison-sentencing rates, and prison-sentence length, with age, gender, criminal history, and current charges considered as factors. PDF: https://courts.ca.gov/system/files/legislative-reports/lr-2025-criminal-dispositions-race-ethnicity-117045.pdf
+
+The annual series authority remains https://agencyreports.ca.gov/report/5339. These report-specific facts are drawn from the Judicial Council report text and report summaries, not extrapolated to years not covered by those reports.
