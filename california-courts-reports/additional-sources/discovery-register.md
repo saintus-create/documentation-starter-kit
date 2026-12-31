@@ -1,6 +1,6 @@
 # Additional Judicial Council report discoveries
 
-This register documents 41 independently located PDF source targets. Seventeen are unique reports not already represented by the same PDF URL in the 592-entry catalogue; 24 are independent copies of reports already catalogued and are retained as full-text extraction targets, not duplicate catalogue entries. It distinguishes full reports available for extraction from bibliographic records and summaries. A record is not represented as full-text until a corresponding UTF-8 file exists under `full-text/`.
+This register documents 43 independently located PDF source targets. Fifteen are unique reports not already represented by the same PDF URL in the 592-entry catalogue; 28 are independent copies of reports already catalogued and are retained as full-text extraction targets, not duplicate catalogue entries. It distinguishes full reports available for extraction from bibliographic records and summaries. A record is not represented as full-text until a corresponding UTF-8 file exists under `full-text/`.
 
 ## Historical annual reports recovered through the U.S. Department of Justice NCJRS
 
@@ -123,7 +123,7 @@ The annual series authority remains https://agencyreports.ca.gov/report/5339. Th
 
 ## Additional full-PDF discoveries added after the first source pass
 
-These reports were located through the Judicial Branch publication catalogue, the Judicial Council's Reports to the Legislature index, and independent legal-aid/library mirrors. Their PDF URLs are confirmed and should be included in the next full-text extraction batch.
+These reports were located through the Judicial Branch publication catalogue, the Judicial Council's Reports to the Legislature index, and independent legal-aid/library mirrors. Their PDF URLs are confirmed and all five reports have now been downloaded and converted into page-marked searchable text under `full-text/`.
 
 ### California Courts Self-Help Centers (June 2007)
 - **PDF:** https://courts.ca.gov/sites/default/files/courts/default/2024-12/rpt_leg_self_help.pdf
